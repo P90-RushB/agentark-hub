@@ -1,5 +1,6 @@
 import hfArtifacts from "../data/hfArtifacts.json";
 import kaggleBench from "../data/kaggleBench.json";
+import taskCovers from "../data/taskCovers.json";
 import taskVideos from "../data/taskVideos.json";
 import { stableSlug, withBase } from "./site.js";
 
@@ -61,6 +62,8 @@ export const taskEntries = Object.values(hfArtifacts.tasks)
   .map((artifact) => {
     const mdx = mdxByTaskId.get(artifact.task_name);
     const data = mdx?.data ?? {};
+    const taskCover = taskCovers[artifact.task_name];
+    const cover = data.cover ?? taskCover?.cover ?? "";
     const dimension = data.dimension ?? (inferredTags(artifact).includes("3d") ? "3d" : "2d");
     const slug = mdx?.slug ?? stableSlug(artifact.task_name);
     const tags = normalizeTags(data.tags ?? inferredTags(artifact), dimension);
@@ -78,7 +81,8 @@ export const taskEntries = Object.values(hfArtifacts.tasks)
         summary,
         dimension,
         tags,
-        cover: data.cover ?? "",
+        cover,
+        coverAlt: data.cover == null ? taskCover?.coverAlt : data.coverAlt,
         videoUrl: data.videoUrl || taskVideos[artifact.task_name] || "",
         status: "published"
       },
@@ -90,7 +94,7 @@ export const taskEntries = Object.values(hfArtifacts.tasks)
         dimension,
         status: "published",
         summary,
-        cover: data.cover ?? "",
+        cover,
         tags,
         platforms: platforms.map((platform) => platform.platform),
         onKaggleBench: matchesKaggle(artifact.task_name, slug)

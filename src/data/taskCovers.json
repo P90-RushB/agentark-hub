@@ -1,0 +1,66 @@
+{
+  "DualScreenShadowEscape3D": {
+    "cover": "/media/tasks/task-583-dual-screen-shadow-escape-3d.webp",
+    "coverAlt": "A bird sculpture stands above three labeled controls on a stage framed by red curtains."
+  },
+  "WhaleCarrierRouteEscape3D": {
+    "cover": "/media/tasks/task-584-whale-carrier-route-escape-3d.webp",
+    "coverAlt": "A blue whale carrier faces two museum arches marked with different clearances."
+  },
+  "SharedLaneToyCarEscape3D": {
+    "cover": "/media/tasks/task-585-shared-lane-toy-car-escape-3d.webp",
+    "coverAlt": "Red and blue toy cars stand beside a yellow switch at a miniature rail junction."
+  },
+  "SculptureOrientationEscape3D": {
+    "cover": "/media/tasks/task-586-sculpture-orientation-escape-3d.webp",
+    "coverAlt": "A sculpture with blue and red axis markers hangs inside a gold ring above the cradle rims."
+  },
+  "TouringCrateTrackingEscape3D": {
+    "cover": "/media/tasks/task-587-touring-crate-tracking-escape-3d.webp",
+    "coverAlt": "Purple touring crates on curved gold tracks at the Flyover station."
+  },
+  "PuppetLinkageProbeEscape3D": {
+    "cover": "/media/tasks/task-588-puppet-linkage-probe-escape-3d.webp",
+    "coverAlt": "Two robot grippers positioned at a turquoise probe and a red linkage wheel."
+  },
+  "ExhibitRuleConflictEscape3D": {
+    "cover": "/media/tasks/task-589-exhibit-rule-conflict-escape-3d.webp",
+    "coverAlt": "A cream display panel with orange and teal shapes beside twin metal rails."
+  },
+  "ReliefLayerOrderEscape3D": {
+    "cover": "/media/tasks/task-590-relief-layer-order-escape-3d.webp",
+    "coverAlt": "A conservation workbench with a relief frame, guide rail, and colored layer samples."
+  },
+  "TurntableFerryEscape3D": {
+    "cover": "/media/tasks/task-591-turntable-ferry-escape-3d.webp",
+    "coverAlt": "Robot grippers around a red folding bird, with circular ferry decks beyond it."
+  },
+  "Task592_FlagTowerCausalEscape3D": {
+    "cover": "/media/tasks/task-592-flag-tower-causal-escape-3d.webp",
+    "coverAlt": "Flag-tower cabinet with a raised red pennant, a tick counter, and blue and orange controls."
+  },
+  "StarLanternWindEscape3D": {
+    "cover": "/media/tasks/task-593-star-lantern-wind-escape-3d.webp",
+    "coverAlt": "Robot grippers carrying a blue-and-red star lantern between brown baffles in a wind corridor."
+  },
+  "SilentFilmGapEscape3D": {
+    "cover": "/media/tasks/task-594-silent-film-gap-escape-3d.webp",
+    "coverAlt": "Silent-film print on a display at left, with a two-screen film apparatus in the neighboring alcove."
+  },
+  "ReusableBridgeEscape3D": {
+    "cover": "/media/tasks/task-595-reusable-bridge-escape-3d.webp",
+    "coverAlt": "An orange bridge spans a gap between marked lanes and yellow guardrails."
+  },
+  "SnowflakeRollerRepairEscape3D": {
+    "cover": "/media/tasks/task-596-snowflake-roller-repair-escape-3d.webp",
+    "coverAlt": "A turquoise roller sits beneath the orange and green repair stand."
+  },
+  "WaterTransferEscape3D": {
+    "cover": "/media/tasks/task-597-water-transfer-escape-3d.webp",
+    "coverAlt": "A robot gripper reaches toward a blue pail beside the water level sign for Pool C."
+  },
+  "DualOutputTheatreEscape3D": {
+    "cover": "/media/tasks/task-598-dual-output-theatre-escape-3d.webp",
+    "coverAlt": "Two rows of colorful gears and blue pulleys on the theatre’s backstage console."
+  }
+}
