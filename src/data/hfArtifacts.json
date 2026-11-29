@@ -2,11 +2,11 @@
   "repo_id": "P90-RushB/AgentArk",
   "dataset_url": "https://huggingface.co/datasets/P90-RushB/AgentArk",
   "registry_created_at": "2026-09-19T13:48:12+00:00",
-  "registry_revision": "b357e608edb3c0f985e2f352501e1f06b937fc09",
-  "manifest_sha256": "dccb87888dc3e4597fd310fc17e1b59fff412fc7cfdc1e7089a280f352ca91c3",
+  "registry_revision": "396561c589b9d0dd583768d08bf261a60917c917",
+  "manifest_sha256": "4d81fac6377317d45e2ea7a146493344132fa422ff60c4a38ed2e27f51d5e612",
   "registry_path": "registry/tasks.jsonl",
-  "registry_url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/registry/tasks.jsonl",
-  "registry_sha256": "37d00cc81ef609ace6b58fb8e2d1e4f170982c189bfe1d327d2a84725bf7aee3",
+  "registry_url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/registry/tasks.jsonl",
+  "registry_sha256": "b6da6823fc7dedc84bb60146dd50b878672dedaee1c08950d7f7a15627d6b4f3",
   "current_release": "env-1.0.8",
   "tasks": {
     "MarbleStop": {
@@ -14726,6 +14726,422 @@
           "path": "artifacts/tasks/0500-0599/0582-UpdatedInspectionNotice3D/task-v1/env-1.0.8/windows/UpdatedInspectionNotice3D-task-v1-env-1.0.8-windows.zip",
           "size_bytes": 2438279,
           "sha256": "d5e895fd2a941f0c957be98c2e98792193839389a85d0bb0b09988d73c969616",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "DualScreenShadowEscape3D": {
+      "task_id": 583,
+      "task_name": "DualScreenShadowEscape3D",
+      "task_version": "v1",
+      "env_version": "1.0.8",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0583-DualScreenShadowEscape3D/task-v1/env-1.0.8/linux/DualScreenShadowEscape3D-task-v1-env-1.0.8-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0583-DualScreenShadowEscape3D/task-v1/env-1.0.8/linux/DualScreenShadowEscape3D-task-v1-env-1.0.8-linux.zip",
+          "size_bytes": 13626186,
+          "sha256": "80507d913e47024d8a77890a098316ae351f2f393b86d726c3b0b9d2f0228f73",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0583-DualScreenShadowEscape3D/task-v1/env-1.0.8/windows/DualScreenShadowEscape3D-task-v1-env-1.0.8-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0583-DualScreenShadowEscape3D/task-v1/env-1.0.8/windows/DualScreenShadowEscape3D-task-v1-env-1.0.8-windows.zip",
+          "size_bytes": 13201180,
+          "sha256": "79136ba318db4a280df8871761a77d10c2d6b3aaaa963007264cd2346963d6d8",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "WhaleCarrierRouteEscape3D": {
+      "task_id": 584,
+      "task_name": "WhaleCarrierRouteEscape3D",
+      "task_version": "v1",
+      "env_version": "1.0.8",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0584-WhaleCarrierRouteEscape3D/task-v1/env-1.0.8/linux/WhaleCarrierRouteEscape3D-task-v1-env-1.0.8-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0584-WhaleCarrierRouteEscape3D/task-v1/env-1.0.8/linux/WhaleCarrierRouteEscape3D-task-v1-env-1.0.8-linux.zip",
+          "size_bytes": 13853692,
+          "sha256": "f569cab7b7f1bfb8dce143fe33de8b31e768db550698140e2dbfcf80bc58a372",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0584-WhaleCarrierRouteEscape3D/task-v1/env-1.0.8/windows/WhaleCarrierRouteEscape3D-task-v1-env-1.0.8-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0584-WhaleCarrierRouteEscape3D/task-v1/env-1.0.8/windows/WhaleCarrierRouteEscape3D-task-v1-env-1.0.8-windows.zip",
+          "size_bytes": 13438198,
+          "sha256": "f5df2ec65b57c837b487d5f3dce8ee14ed4f5ae1c0bb87abba5e376322f78f38",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "SharedLaneToyCarEscape3D": {
+      "task_id": 585,
+      "task_name": "SharedLaneToyCarEscape3D",
+      "task_version": "v1",
+      "env_version": "1.0.8",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0585-SharedLaneToyCarEscape3D/task-v1/env-1.0.8/linux/SharedLaneToyCarEscape3D-task-v1-env-1.0.8-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0585-SharedLaneToyCarEscape3D/task-v1/env-1.0.8/linux/SharedLaneToyCarEscape3D-task-v1-env-1.0.8-linux.zip",
+          "size_bytes": 14948086,
+          "sha256": "5b70c280eabc107e33aee9272bd37dab1712b7f875cd06476b02ef1bdec97185",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0585-SharedLaneToyCarEscape3D/task-v1/env-1.0.8/windows/SharedLaneToyCarEscape3D-task-v1-env-1.0.8-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0585-SharedLaneToyCarEscape3D/task-v1/env-1.0.8/windows/SharedLaneToyCarEscape3D-task-v1-env-1.0.8-windows.zip",
+          "size_bytes": 14524361,
+          "sha256": "d2c0a912446893d74cb62d3614388b5e97a3bb20f67a6fb843dc55eb8ee05801",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "SculptureOrientationEscape3D": {
+      "task_id": 586,
+      "task_name": "SculptureOrientationEscape3D",
+      "task_version": "v1",
+      "env_version": "1.0.8",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0586-SculptureOrientationEscape3D/task-v1/env-1.0.8/linux/SculptureOrientationEscape3D-task-v1-env-1.0.8-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0586-SculptureOrientationEscape3D/task-v1/env-1.0.8/linux/SculptureOrientationEscape3D-task-v1-env-1.0.8-linux.zip",
+          "size_bytes": 15514235,
+          "sha256": "e0c287c6a5bb0bc3a062530a9e1ca5bd32f89f8069ecc07955b7c900dfb7da70",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0586-SculptureOrientationEscape3D/task-v1/env-1.0.8/windows/SculptureOrientationEscape3D-task-v1-env-1.0.8-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0586-SculptureOrientationEscape3D/task-v1/env-1.0.8/windows/SculptureOrientationEscape3D-task-v1-env-1.0.8-windows.zip",
+          "size_bytes": 15103765,
+          "sha256": "b7a12ebae57401a27f1b4da176404eb03ea0cd36dfb8004960bdd49de6c7fc6e",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "TouringCrateTrackingEscape3D": {
+      "task_id": 587,
+      "task_name": "TouringCrateTrackingEscape3D",
+      "task_version": "v1",
+      "env_version": "1.0.8",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0587-TouringCrateTrackingEscape3D/task-v1/env-1.0.8/linux/TouringCrateTrackingEscape3D-task-v1-env-1.0.8-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0587-TouringCrateTrackingEscape3D/task-v1/env-1.0.8/linux/TouringCrateTrackingEscape3D-task-v1-env-1.0.8-linux.zip",
+          "size_bytes": 13945431,
+          "sha256": "5c7d7a22812e23c51ea9d88afbef2926c9949910529e7b8137a2f7a8e774e54a",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0587-TouringCrateTrackingEscape3D/task-v1/env-1.0.8/windows/TouringCrateTrackingEscape3D-task-v1-env-1.0.8-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0587-TouringCrateTrackingEscape3D/task-v1/env-1.0.8/windows/TouringCrateTrackingEscape3D-task-v1-env-1.0.8-windows.zip",
+          "size_bytes": 12994550,
+          "sha256": "3f5e610314b9fed43f936039b299479652055b3ea753fd751b29aeed489553ec",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "PuppetLinkageProbeEscape3D": {
+      "task_id": 588,
+      "task_name": "PuppetLinkageProbeEscape3D",
+      "task_version": "v1",
+      "env_version": "1.0.8",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0588-PuppetLinkageProbeEscape3D/task-v1/env-1.0.8/linux/PuppetLinkageProbeEscape3D-task-v1-env-1.0.8-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0588-PuppetLinkageProbeEscape3D/task-v1/env-1.0.8/linux/PuppetLinkageProbeEscape3D-task-v1-env-1.0.8-linux.zip",
+          "size_bytes": 14002282,
+          "sha256": "233a5bdd35017427725ea660ea8cd80daee8c7ed5965a8af354a1174db9d34fa",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0588-PuppetLinkageProbeEscape3D/task-v1/env-1.0.8/windows/PuppetLinkageProbeEscape3D-task-v1-env-1.0.8-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0588-PuppetLinkageProbeEscape3D/task-v1/env-1.0.8/windows/PuppetLinkageProbeEscape3D-task-v1-env-1.0.8-windows.zip",
+          "size_bytes": 13048462,
+          "sha256": "2b6a4432f92dc19c3e8171b20b897d68c8ba5575e9082b20084997ca7b00c8c9",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "ExhibitRuleConflictEscape3D": {
+      "task_id": 589,
+      "task_name": "ExhibitRuleConflictEscape3D",
+      "task_version": "v1",
+      "env_version": "1.0.8",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0589-ExhibitRuleConflictEscape3D/task-v1/env-1.0.8/linux/ExhibitRuleConflictEscape3D-task-v1-env-1.0.8-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0589-ExhibitRuleConflictEscape3D/task-v1/env-1.0.8/linux/ExhibitRuleConflictEscape3D-task-v1-env-1.0.8-linux.zip",
+          "size_bytes": 13686501,
+          "sha256": "8eadd1a9039591ad9377e4d5bef67399b4c48e051260dd7d89af35abf8af0de0",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0589-ExhibitRuleConflictEscape3D/task-v1/env-1.0.8/windows/ExhibitRuleConflictEscape3D-task-v1-env-1.0.8-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0589-ExhibitRuleConflictEscape3D/task-v1/env-1.0.8/windows/ExhibitRuleConflictEscape3D-task-v1-env-1.0.8-windows.zip",
+          "size_bytes": 13235985,
+          "sha256": "6c84192a6b425a03af17f04b6938aead3ac5e7d3f95e1d6ea662cfe99a28a82f",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "ReliefLayerOrderEscape3D": {
+      "task_id": 590,
+      "task_name": "ReliefLayerOrderEscape3D",
+      "task_version": "v2",
+      "env_version": "1.0.8",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0590-ReliefLayerOrderEscape3D/task-v2/env-1.0.8/linux/ReliefLayerOrderEscape3D-task-v2-env-1.0.8-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0590-ReliefLayerOrderEscape3D/task-v2/env-1.0.8/linux/ReliefLayerOrderEscape3D-task-v2-env-1.0.8-linux.zip",
+          "size_bytes": 13762766,
+          "sha256": "5af34ba65ce341ab3fe31efda81c180ed9e7d014a0ff71da92efe12ef70f4bc1",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0590-ReliefLayerOrderEscape3D/task-v2/env-1.0.8/windows/ReliefLayerOrderEscape3D-task-v2-env-1.0.8-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0590-ReliefLayerOrderEscape3D/task-v2/env-1.0.8/windows/ReliefLayerOrderEscape3D-task-v2-env-1.0.8-windows.zip",
+          "size_bytes": 13346099,
+          "sha256": "50bdd5d7ff583743bb015daa720f08323141257323d4a6277941616847631211",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "TurntableFerryEscape3D": {
+      "task_id": 591,
+      "task_name": "TurntableFerryEscape3D",
+      "task_version": "v1",
+      "env_version": "1.0.8",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0591-TurntableFerryEscape3D/task-v1/env-1.0.8/linux/TurntableFerryEscape3D-task-v1-env-1.0.8-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0591-TurntableFerryEscape3D/task-v1/env-1.0.8/linux/TurntableFerryEscape3D-task-v1-env-1.0.8-linux.zip",
+          "size_bytes": 14063393,
+          "sha256": "e2dc82191154c84e141b20713d231a709f390e3f6fe6ee91ffa21663b11301e6",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0591-TurntableFerryEscape3D/task-v1/env-1.0.8/windows/TurntableFerryEscape3D-task-v1-env-1.0.8-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0591-TurntableFerryEscape3D/task-v1/env-1.0.8/windows/TurntableFerryEscape3D-task-v1-env-1.0.8-windows.zip",
+          "size_bytes": 13623417,
+          "sha256": "ad17662d5a3eca43e2dfe4e0b7fc94864ad6222781da0a9cb4d0f2e71ac20757",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "Task592_FlagTowerCausalEscape3D": {
+      "task_id": 592,
+      "task_name": "Task592_FlagTowerCausalEscape3D",
+      "task_version": "v1",
+      "env_version": "1.0.8",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0592-Task592_FlagTowerCausalEscape3D/task-v1/env-1.0.8/linux/Task592_FlagTowerCausalEscape3D-task-v1-env-1.0.8-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0592-Task592_FlagTowerCausalEscape3D/task-v1/env-1.0.8/linux/Task592_FlagTowerCausalEscape3D-task-v1-env-1.0.8-linux.zip",
+          "size_bytes": 14168585,
+          "sha256": "06f73494ddf40c38a8a0721cc59d07470fc5f3a462200ad92ce4a6f8a573b788",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0592-Task592_FlagTowerCausalEscape3D/task-v1/env-1.0.8/windows/Task592_FlagTowerCausalEscape3D-task-v1-env-1.0.8-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0592-Task592_FlagTowerCausalEscape3D/task-v1/env-1.0.8/windows/Task592_FlagTowerCausalEscape3D-task-v1-env-1.0.8-windows.zip",
+          "size_bytes": 13750938,
+          "sha256": "23ab48c36cf152fec9f8d284dfef7b38c842add9f856e2c6a9e271d539f6e0bd",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "StarLanternWindEscape3D": {
+      "task_id": 593,
+      "task_name": "StarLanternWindEscape3D",
+      "task_version": "v1",
+      "env_version": "1.0.8",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0593-StarLanternWindEscape3D/task-v1/env-1.0.8/linux/StarLanternWindEscape3D-task-v1-env-1.0.8-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0593-StarLanternWindEscape3D/task-v1/env-1.0.8/linux/StarLanternWindEscape3D-task-v1-env-1.0.8-linux.zip",
+          "size_bytes": 13527651,
+          "sha256": "d8646d1ba3317c3db917d9d62765d9bd7e55903160b975ec67a344dc2f18cbfe",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0593-StarLanternWindEscape3D/task-v1/env-1.0.8/windows/StarLanternWindEscape3D-task-v1-env-1.0.8-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0593-StarLanternWindEscape3D/task-v1/env-1.0.8/windows/StarLanternWindEscape3D-task-v1-env-1.0.8-windows.zip",
+          "size_bytes": 13109777,
+          "sha256": "b0c9cd85d4d4e779ff0de0d36efca579fc84cc974165bb0d434572e6e376b503",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "SilentFilmGapEscape3D": {
+      "task_id": 594,
+      "task_name": "SilentFilmGapEscape3D",
+      "task_version": "v1",
+      "env_version": "1.0.8",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0594-SilentFilmGapEscape3D/task-v1/env-1.0.8/linux/SilentFilmGapEscape3D-task-v1-env-1.0.8-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0594-SilentFilmGapEscape3D/task-v1/env-1.0.8/linux/SilentFilmGapEscape3D-task-v1-env-1.0.8-linux.zip",
+          "size_bytes": 13521226,
+          "sha256": "921ad7bb40cb058ce06fcd04cd4c0f185961d09a5447179c1b562703e655141a",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0594-SilentFilmGapEscape3D/task-v1/env-1.0.8/windows/SilentFilmGapEscape3D-task-v1-env-1.0.8-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0594-SilentFilmGapEscape3D/task-v1/env-1.0.8/windows/SilentFilmGapEscape3D-task-v1-env-1.0.8-windows.zip",
+          "size_bytes": 13089063,
+          "sha256": "5745e431812ce454bcbd8554c1c726abc4a4e6cac3059ab7b90ea3d9f97744ec",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "ReusableBridgeEscape3D": {
+      "task_id": 595,
+      "task_name": "ReusableBridgeEscape3D",
+      "task_version": "v1",
+      "env_version": "1.0.8",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0595-ReusableBridgeEscape3D/task-v1/env-1.0.8/linux/ReusableBridgeEscape3D-task-v1-env-1.0.8-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0595-ReusableBridgeEscape3D/task-v1/env-1.0.8/linux/ReusableBridgeEscape3D-task-v1-env-1.0.8-linux.zip",
+          "size_bytes": 15619977,
+          "sha256": "81ffe8a581be74b4d39058a29e715ed8845a15b2b18cbad88d43352c7e322811",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0595-ReusableBridgeEscape3D/task-v1/env-1.0.8/windows/ReusableBridgeEscape3D-task-v1-env-1.0.8-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0595-ReusableBridgeEscape3D/task-v1/env-1.0.8/windows/ReusableBridgeEscape3D-task-v1-env-1.0.8-windows.zip",
+          "size_bytes": 15186350,
+          "sha256": "32d50667558d4ca4db9be94ed6433cf5b898c664a1fd1cc1c7b9141203dad527",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "SnowflakeRollerRepairEscape3D": {
+      "task_id": 596,
+      "task_name": "SnowflakeRollerRepairEscape3D",
+      "task_version": "v1",
+      "env_version": "1.0.8",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0596-SnowflakeRollerRepairEscape3D/task-v1/env-1.0.8/linux/SnowflakeRollerRepairEscape3D-task-v1-env-1.0.8-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0596-SnowflakeRollerRepairEscape3D/task-v1/env-1.0.8/linux/SnowflakeRollerRepairEscape3D-task-v1-env-1.0.8-linux.zip",
+          "size_bytes": 13499614,
+          "sha256": "1ee8d0d69365937f0bf31a88d8c8c7d99646f8b0537f6eed81ed647cb7ea9ebe",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0596-SnowflakeRollerRepairEscape3D/task-v1/env-1.0.8/windows/SnowflakeRollerRepairEscape3D-task-v1-env-1.0.8-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0596-SnowflakeRollerRepairEscape3D/task-v1/env-1.0.8/windows/SnowflakeRollerRepairEscape3D-task-v1-env-1.0.8-windows.zip",
+          "size_bytes": 13087351,
+          "sha256": "6fa8bb99ce4f3da37f932f680c0d1b18ce4897bf8f43b8745dc77a0cf46fd9a1",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "WaterTransferEscape3D": {
+      "task_id": 597,
+      "task_name": "WaterTransferEscape3D",
+      "task_version": "v1",
+      "env_version": "1.0.8",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0597-WaterTransferEscape3D/task-v1/env-1.0.8/linux/WaterTransferEscape3D-task-v1-env-1.0.8-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0597-WaterTransferEscape3D/task-v1/env-1.0.8/linux/WaterTransferEscape3D-task-v1-env-1.0.8-linux.zip",
+          "size_bytes": 13520842,
+          "sha256": "881db6f01e333e0b076f0e8d1f6cebe881c94c62e5fc33b066c9d2d05c7723f4",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0597-WaterTransferEscape3D/task-v1/env-1.0.8/windows/WaterTransferEscape3D-task-v1-env-1.0.8-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0597-WaterTransferEscape3D/task-v1/env-1.0.8/windows/WaterTransferEscape3D-task-v1-env-1.0.8-windows.zip",
+          "size_bytes": 13122513,
+          "sha256": "1c0e2c3116f1eff317bdc8e6b3b75d06ea20a540f3c2e183640cf589c1151edc",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "DualOutputTheatreEscape3D": {
+      "task_id": 598,
+      "task_name": "DualOutputTheatreEscape3D",
+      "task_version": "v1",
+      "env_version": "1.0.8",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0598-DualOutputTheatreEscape3D/task-v1/env-1.0.8/linux/DualOutputTheatreEscape3D-task-v1-env-1.0.8-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0598-DualOutputTheatreEscape3D/task-v1/env-1.0.8/linux/DualOutputTheatreEscape3D-task-v1-env-1.0.8-linux.zip",
+          "size_bytes": 13834031,
+          "sha256": "2ce571ff76a7beddb8211ef3b1609db59008ba4c8ec209e2d183e417363a6ece",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/artifacts/tasks/0500-0599/0598-DualOutputTheatreEscape3D/task-v1/env-1.0.8/windows/DualOutputTheatreEscape3D-task-v1-env-1.0.8-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0598-DualOutputTheatreEscape3D/task-v1/env-1.0.8/windows/DualOutputTheatreEscape3D-task-v1-env-1.0.8-windows.zip",
+          "size_bytes": 13427699,
+          "sha256": "53df5660daf5c1044d7db057767a9c7efe9ef5c36765fe8314d220eb7f6a69d5",
           "archive_format": "zip"
         }
       }
