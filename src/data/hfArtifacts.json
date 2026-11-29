@@ -2,11 +2,11 @@
   "repo_id": "P90-RushB/AgentArk",
   "dataset_url": "https://huggingface.co/datasets/P90-RushB/AgentArk",
   "registry_created_at": "2026-09-19T13:48:12+00:00",
-  "registry_revision": "3b5f1a9d4255b21ebbcd2ea7ed49792204151f77",
-  "manifest_sha256": "e8d04d422fe131b9ce91b73ad21bf13f9e17d92018173ab07bd7aa23221bb97e",
+  "registry_revision": "b357e608edb3c0f985e2f352501e1f06b937fc09",
+  "manifest_sha256": "dccb87888dc3e4597fd310fc17e1b59fff412fc7cfdc1e7089a280f352ca91c3",
   "registry_path": "registry/tasks.jsonl",
-  "registry_url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/registry/tasks.jsonl",
-  "registry_sha256": "bef9d47cac2cf8b07d433ea0ccf1e2d323baf63a87d97150dd10c7d09436716c",
+  "registry_url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/registry/tasks.jsonl",
+  "registry_sha256": "37d00cc81ef609ace6b58fb8e2d1e4f170982c189bfe1d327d2a84725bf7aee3",
   "current_release": "env-1.0.8",
   "tasks": {
     "MarbleStop": {
@@ -13192,6 +13192,838 @@
           "path": "artifacts/tasks/0500-0599/0523-ConveyorBrakeHandoff/task-v1/env-1.0.7/windows/ConveyorBrakeHandoff-task-v1-env-1.0.7-windows.zip",
           "size_bytes": 4360050,
           "sha256": "b7160a4d1f20769560bc6fbe89c00f814570587ad6df24e67e616cd6a1f5af40",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "ClearGateBankShot": {
+      "task_id": 524,
+      "task_name": "ClearGateBankShot",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0524-ClearGateBankShot/task-v1/env-1.0.7/linux/ClearGateBankShot-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0524-ClearGateBankShot/task-v1/env-1.0.7/linux/ClearGateBankShot-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 4495889,
+          "sha256": "2ef80c1f505da406828e1698c871b2ee51ba3aefcc68bdad80968f9ded680301",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0524-ClearGateBankShot/task-v1/env-1.0.7/windows/ClearGateBankShot-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0524-ClearGateBankShot/task-v1/env-1.0.7/windows/ClearGateBankShot-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4079374,
+          "sha256": "920f7a6cdfb2b4b36366af4d705636475d1d0ea05e892c9203d92a22e059882c",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "ImpactLatchRelay": {
+      "task_id": 525,
+      "task_name": "ImpactLatchRelay",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0525-ImpactLatchRelay/task-v1/env-1.0.7/linux/ImpactLatchRelay-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0525-ImpactLatchRelay/task-v1/env-1.0.7/linux/ImpactLatchRelay-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 4617091,
+          "sha256": "60e7b1608022f3fa0b76e64e942a05b9f09b4ad2e6e0a2273d3de644d1f9e30b",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0525-ImpactLatchRelay/task-v1/env-1.0.7/windows/ImpactLatchRelay-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0525-ImpactLatchRelay/task-v1/env-1.0.7/windows/ImpactLatchRelay-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4197289,
+          "sha256": "3ae5ec48aec6b8b958f84f69236f10c5b4417fb6c4b08e5d7f237415158b6694",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "MomentumFlipRecovery": {
+      "task_id": 526,
+      "task_name": "MomentumFlipRecovery",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0526-MomentumFlipRecovery/task-v1/env-1.0.7/linux/MomentumFlipRecovery-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0526-MomentumFlipRecovery/task-v1/env-1.0.7/linux/MomentumFlipRecovery-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 4459754,
+          "sha256": "59e95e8100a1827293c31e7d8943f2a1d3185d6e79fc3b102065fc6cb5c057f0",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0526-MomentumFlipRecovery/task-v1/env-1.0.7/windows/MomentumFlipRecovery-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0526-MomentumFlipRecovery/task-v1/env-1.0.7/windows/MomentumFlipRecovery-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4044304,
+          "sha256": "9195e4e60b05a382396ef79567fb811bad531d771340485394312d1b3555c65e",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "DominoCausalBridge": {
+      "task_id": 527,
+      "task_name": "DominoCausalBridge",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0527-DominoCausalBridge/task-v1/env-1.0.7/linux/DominoCausalBridge-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0527-DominoCausalBridge/task-v1/env-1.0.7/linux/DominoCausalBridge-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 5002680,
+          "sha256": "f1de808cb9ab263dd4a2f6dbb9d4a34a2de644217c39c90ee6b2d02a14aaa801",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0527-DominoCausalBridge/task-v1/env-1.0.7/windows/DominoCausalBridge-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0527-DominoCausalBridge/task-v1/env-1.0.7/windows/DominoCausalBridge-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4589165,
+          "sha256": "51f68feaab32b672a0a588856fcff50e81164024b915a4d1cd3ff27283652cf6",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "CupTossRecatch": {
+      "task_id": 528,
+      "task_name": "CupTossRecatch",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0528-CupTossRecatch/task-v1/env-1.0.7/linux/CupTossRecatch-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0528-CupTossRecatch/task-v1/env-1.0.7/linux/CupTossRecatch-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 4473405,
+          "sha256": "cc4a3eda360e864ba97244ee85a255571b34b23b1339bc5c7bce8158decc961e",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0528-CupTossRecatch/task-v1/env-1.0.7/windows/CupTossRecatch-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0528-CupTossRecatch/task-v1/env-1.0.7/windows/CupTossRecatch-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4057297,
+          "sha256": "f66454969ec13753d7b485af0da7cff294afc7881eb2ab696942acd5a14372cb",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "MovingChuteRelay": {
+      "task_id": 529,
+      "task_name": "MovingChuteRelay",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0529-MovingChuteRelay/task-v1/env-1.0.7/linux/MovingChuteRelay-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0529-MovingChuteRelay/task-v1/env-1.0.7/linux/MovingChuteRelay-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 4494026,
+          "sha256": "933badfff197cc363ef76487057aa722dd4a2abffa783bf3f2a9c83ec9420417",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0529-MovingChuteRelay/task-v1/env-1.0.7/windows/MovingChuteRelay-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0529-MovingChuteRelay/task-v1/env-1.0.7/windows/MovingChuteRelay-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4080939,
+          "sha256": "5c55769477093ba40d0c942f2722b7ab25a43c8db84f924a3775c9a3f7a90708",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "SpringGatePuckRelay": {
+      "task_id": 530,
+      "task_name": "SpringGatePuckRelay",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0530-SpringGatePuckRelay/task-v1/env-1.0.7/linux/SpringGatePuckRelay-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0530-SpringGatePuckRelay/task-v1/env-1.0.7/linux/SpringGatePuckRelay-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 4507113,
+          "sha256": "005cceddeb5c470f5e678d0b7f3129f589c8cb98c676360c6442ea3bfa3b8bdb",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0530-SpringGatePuckRelay/task-v1/env-1.0.7/windows/SpringGatePuckRelay-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0530-SpringGatePuckRelay/task-v1/env-1.0.7/windows/SpringGatePuckRelay-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4088094,
+          "sha256": "7143f2ca52d7696b78fdd930ef4c0e736fbf3731baaeab4aeaeb90ca656c45c8",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "FunnelBottleBeadTransfer": {
+      "task_id": 531,
+      "task_name": "FunnelBottleBeadTransfer",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0531-FunnelBottleBeadTransfer/task-v1/env-1.0.7/linux/FunnelBottleBeadTransfer-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0531-FunnelBottleBeadTransfer/task-v1/env-1.0.7/linux/FunnelBottleBeadTransfer-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 5001439,
+          "sha256": "85b18d5a37d5d5e65e051090e408ec9e1fe1d09eb6778fe2b64d1079ccfd2f90",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0531-FunnelBottleBeadTransfer/task-v1/env-1.0.7/windows/FunnelBottleBeadTransfer-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0531-FunnelBottleBeadTransfer/task-v1/env-1.0.7/windows/FunnelBottleBeadTransfer-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4431882,
+          "sha256": "a98df777f319a4d2a04a02a1e0c4d301ba967334cf3960f39bb012c072624749",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "BoardBookSingleLeaf": {
+      "task_id": 532,
+      "task_name": "BoardBookSingleLeaf",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0532-BoardBookSingleLeaf/task-v1/env-1.0.7/linux/BoardBookSingleLeaf-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0532-BoardBookSingleLeaf/task-v1/env-1.0.7/linux/BoardBookSingleLeaf-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 4999156,
+          "sha256": "80a8746cfbe12f44594bc64ad41a10ecd2089dade3c981fe07122ad37d69a464",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0532-BoardBookSingleLeaf/task-v1/env-1.0.7/windows/BoardBookSingleLeaf-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0532-BoardBookSingleLeaf/task-v1/env-1.0.7/windows/BoardBookSingleLeaf-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4579849,
+          "sha256": "0d5434f9361cae8f2e278731d19da239267c3a2b0755e77678fc5de9f4a81f2e",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "PermanentCreaseFold": {
+      "task_id": 533,
+      "task_name": "PermanentCreaseFold",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0533-PermanentCreaseFold/task-v1/env-1.0.7/linux/PermanentCreaseFold-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0533-PermanentCreaseFold/task-v1/env-1.0.7/linux/PermanentCreaseFold-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 4476676,
+          "sha256": "40d819e5c1eaedbf4441a753e008c010bce83efc72f88c85de9b2a080aca5669",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0533-PermanentCreaseFold/task-v1/env-1.0.7/windows/PermanentCreaseFold-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0533-PermanentCreaseFold/task-v1/env-1.0.7/windows/PermanentCreaseFold-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4058235,
+          "sha256": "fd030885fb6e7b105038162a1fd7b23cbdf8ddbca5c3c249fb97595b82b54ae6",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "SquareAndStaple": {
+      "task_id": 534,
+      "task_name": "SquareAndStaple",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0534-SquareAndStaple/task-v1/env-1.0.7/linux/SquareAndStaple-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0534-SquareAndStaple/task-v1/env-1.0.7/linux/SquareAndStaple-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 4586245,
+          "sha256": "ffe6d30262728ddfc2ba66abda56e7fd8853ded2d1ff11c408ae4933f549f88a",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0534-SquareAndStaple/task-v1/env-1.0.7/windows/SquareAndStaple-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0534-SquareAndStaple/task-v1/env-1.0.7/windows/SquareAndStaple-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4162183,
+          "sha256": "7a7f087e61a9cd8ecc310ba3bb09ed6dab41b0f3bea483f05d83bb2aea617fd4",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "WhiskOrbitAndDrain": {
+      "task_id": 535,
+      "task_name": "WhiskOrbitAndDrain",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0535-WhiskOrbitAndDrain/task-v1/env-1.0.7/linux/WhiskOrbitAndDrain-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0535-WhiskOrbitAndDrain/task-v1/env-1.0.7/linux/WhiskOrbitAndDrain-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 5911195,
+          "sha256": "487bb864f729e5ff8bb7117535a9264982f617e0a3516ba22d3d6c284fc9329a",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0535-WhiskOrbitAndDrain/task-v1/env-1.0.7/windows/WhiskOrbitAndDrain-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0535-WhiskOrbitAndDrain/task-v1/env-1.0.7/windows/WhiskOrbitAndDrain-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 5334243,
+          "sha256": "b3260d9054a82c90b795ac650b0dcf0f764ba4fb0924a7a5547746a9601f26c2",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "LockPumpInflateRelease": {
+      "task_id": 536,
+      "task_name": "LockPumpInflateRelease",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0536-LockPumpInflateRelease/task-v1/env-1.0.7/linux/LockPumpInflateRelease-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0536-LockPumpInflateRelease/task-v1/env-1.0.7/linux/LockPumpInflateRelease-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 5459314,
+          "sha256": "9dc8ecbf6c2dc49bdd60842eecf172a4f4cf975bd619494ac545621b520afade",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0536-LockPumpInflateRelease/task-v1/env-1.0.7/windows/LockPumpInflateRelease-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0536-LockPumpInflateRelease/task-v1/env-1.0.7/windows/LockPumpInflateRelease-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 5020614,
+          "sha256": "794f65ddbfcb7a66d91a5553579bfcca50d510085f2e861dd8884fbabf757084",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "HammerSeatNail": {
+      "task_id": 537,
+      "task_name": "HammerSeatNail",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0537-HammerSeatNail/task-v1/env-1.0.7/linux/HammerSeatNail-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0537-HammerSeatNail/task-v1/env-1.0.7/linux/HammerSeatNail-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 4453694,
+          "sha256": "c19e38f8efdb61cb2ab74a277a6c47841c5c0df14dc650af35d9dbbf6cbb3792",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0537-HammerSeatNail/task-v1/env-1.0.7/windows/HammerSeatNail-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0537-HammerSeatNail/task-v1/env-1.0.7/windows/HammerSeatNail-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4042263,
+          "sha256": "ddad59229469c07149257630add308051ae15da2eecd589e006295c293027d19",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "LayeredFoodAssembly": {
+      "task_id": 538,
+      "task_name": "LayeredFoodAssembly",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0538-LayeredFoodAssembly/task-v1/env-1.0.7/linux/LayeredFoodAssembly-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0538-LayeredFoodAssembly/task-v1/env-1.0.7/linux/LayeredFoodAssembly-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 5242498,
+          "sha256": "a7ca5cca5a5682573fc81f3e33dbb98becedd01a67603dcc7a99715e52f91543",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0538-LayeredFoodAssembly/task-v1/env-1.0.7/windows/LayeredFoodAssembly-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0538-LayeredFoodAssembly/task-v1/env-1.0.7/windows/LayeredFoodAssembly-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4821805,
+          "sha256": "78de4446eb4dd98e449aeeb06e98c81cbf98ed76a0db878ba4298ef2ee888893",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "LatchBlockProof": {
+      "task_id": 539,
+      "task_name": "LatchBlockProof",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0539-LatchBlockProof/task-v1/env-1.0.7/linux/LatchBlockProof-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0539-LatchBlockProof/task-v1/env-1.0.7/linux/LatchBlockProof-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 4489023,
+          "sha256": "46f03f0026777cfdd99b9621ad9eb5f2fb318bf7b91b36f496e841031bb73ecd",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0539-LatchBlockProof/task-v1/env-1.0.7/windows/LatchBlockProof-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0539-LatchBlockProof/task-v1/env-1.0.7/windows/LatchBlockProof-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4071713,
+          "sha256": "bf75c2c2087409b27041b6a32590b6fce80858091e2a6c37af4f06bb0642f6bc",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "PressByNumberBench": {
+      "task_id": 540,
+      "task_name": "PressByNumberBench",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0540-PressByNumberBench/task-v1/env-1.0.7/linux/PressByNumberBench-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0540-PressByNumberBench/task-v1/env-1.0.7/linux/PressByNumberBench-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 4472041,
+          "sha256": "50ae81c4b284aa52d36b9083d030d54c40015afd4a9562388a94dd2a8a642405",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0540-PressByNumberBench/task-v1/env-1.0.7/windows/PressByNumberBench-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0540-PressByNumberBench/task-v1/env-1.0.7/windows/PressByNumberBench-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4057754,
+          "sha256": "0d9dd3d6ef15f9a19499a2a7f8a3e049bddc92508975e953344b5f1a4e735b07",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "RopeThreading": {
+      "task_id": 541,
+      "task_name": "RopeThreading",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0541-RopeThreading/task-v1/env-1.0.7/linux/RopeThreading-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0541-RopeThreading/task-v1/env-1.0.7/linux/RopeThreading-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 4572110,
+          "sha256": "2c52800fe10ca6e6abe0871d8378cd00dd47d693a587bf68f2d86a0f73e0e741",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0541-RopeThreading/task-v1/env-1.0.7/windows/RopeThreading-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0541-RopeThreading/task-v1/env-1.0.7/windows/RopeThreading-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4169063,
+          "sha256": "2e99a5537cb05ef1e860dc5dd52e8a907e47a8c04ca9212c0e54774340383d47",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "DoubleSupportBridgeTower": {
+      "task_id": 542,
+      "task_name": "DoubleSupportBridgeTower",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0542-DoubleSupportBridgeTower/task-v1/env-1.0.7/linux/DoubleSupportBridgeTower-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0542-DoubleSupportBridgeTower/task-v1/env-1.0.7/linux/DoubleSupportBridgeTower-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 5047502,
+          "sha256": "cc56a61ad9db535ecd6c97afec7f3bc531c36ee48d1ece88c15a3d816f79342b",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0542-DoubleSupportBridgeTower/task-v1/env-1.0.7/windows/DoubleSupportBridgeTower-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0542-DoubleSupportBridgeTower/task-v1/env-1.0.7/windows/DoubleSupportBridgeTower-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4619085,
+          "sha256": "a02c5b3f6000250374450b5a8cc51181f7b807e66970253820f538ae2eadebe5",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "XylophoneStrike": {
+      "task_id": 543,
+      "task_name": "XylophoneStrike",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0543-XylophoneStrike/task-v1/env-1.0.7/linux/XylophoneStrike-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0543-XylophoneStrike/task-v1/env-1.0.7/linux/XylophoneStrike-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 4652288,
+          "sha256": "f454ab20dda5c06a4a5eb3a48463ecb68d7f42e9ab17ef476904b946d1cf0e48",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0543-XylophoneStrike/task-v1/env-1.0.7/windows/XylophoneStrike-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0543-XylophoneStrike/task-v1/env-1.0.7/windows/XylophoneStrike-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4231582,
+          "sha256": "66b0c471dc586590d3611db7007ac61c20f369ceeb847714a5c6e2cc30ef99d8",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "BimanualScannerAlignment": {
+      "task_id": 544,
+      "task_name": "BimanualScannerAlignment",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0544-BimanualScannerAlignment/task-v1/env-1.0.7/linux/BimanualScannerAlignment-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0544-BimanualScannerAlignment/task-v1/env-1.0.7/linux/BimanualScannerAlignment-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 5088846,
+          "sha256": "356f259fb8469688e19176154448118d1d198e3612fd990e13257316a794e843",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0544-BimanualScannerAlignment/task-v1/env-1.0.7/windows/BimanualScannerAlignment-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0544-BimanualScannerAlignment/task-v1/env-1.0.7/windows/BimanualScannerAlignment-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4657804,
+          "sha256": "ecc5d0b216942edf79d54ad9d0f4e0f85be090a09a44de67ab98809982404b6a",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "VerticalPlateRackLoad": {
+      "task_id": 545,
+      "task_name": "VerticalPlateRackLoad",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0545-VerticalPlateRackLoad/task-v1/env-1.0.7/linux/VerticalPlateRackLoad-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0545-VerticalPlateRackLoad/task-v1/env-1.0.7/linux/VerticalPlateRackLoad-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 5239742,
+          "sha256": "d32c94b5a35e3ddf79fe808e9a4c47f2a854d5177c3a8024aa54402e258b8513",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0545-VerticalPlateRackLoad/task-v1/env-1.0.7/windows/VerticalPlateRackLoad-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0545-VerticalPlateRackLoad/task-v1/env-1.0.7/windows/VerticalPlateRackLoad-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4823025,
+          "sha256": "041b74b3c48335eeaba39f3a504d3e047fb2f91a42ccf2a9b86324d5b61e1eca",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "DemonstratedSortOrder": {
+      "task_id": 546,
+      "task_name": "DemonstratedSortOrder",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0546-DemonstratedSortOrder/task-v1/env-1.0.7/linux/DemonstratedSortOrder-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0546-DemonstratedSortOrder/task-v1/env-1.0.7/linux/DemonstratedSortOrder-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 4759748,
+          "sha256": "91afeb91eab7730692b764167b28694ae6bf8ae0db0c998179070db400a65cfe",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0546-DemonstratedSortOrder/task-v1/env-1.0.7/windows/DemonstratedSortOrder-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0546-DemonstratedSortOrder/task-v1/env-1.0.7/windows/DemonstratedSortOrder-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4345808,
+          "sha256": "cdef6406430e13ab6e0bd6cacb9e72909a35a0fd5626cd8842fca7db44bbb8c7",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "NestedBowls": {
+      "task_id": 547,
+      "task_name": "NestedBowls",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0547-NestedBowls/task-v1/env-1.0.7/linux/NestedBowls-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0547-NestedBowls/task-v1/env-1.0.7/linux/NestedBowls-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 4992947,
+          "sha256": "1250c404a0b4dfc60a49c389340ee81e358fbb6dfc1b8c4f13bea2c42725873e",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0547-NestedBowls/task-v1/env-1.0.7/windows/NestedBowls-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0547-NestedBowls/task-v1/env-1.0.7/windows/NestedBowls-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4584460,
+          "sha256": "003cf2df073ee6a8e1d18e20eb1a84d942d2e0985ce8a5e83f346abf9fabe2c4",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "RampFrictionIdentification": {
+      "task_id": 548,
+      "task_name": "RampFrictionIdentification",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0548-RampFrictionIdentification/task-v1/env-1.0.7/linux/RampFrictionIdentification-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0548-RampFrictionIdentification/task-v1/env-1.0.7/linux/RampFrictionIdentification-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 4510289,
+          "sha256": "1d914314cdd496bad6a2237e312a2ac7b54044870f26fc3a1900c8037a839ff7",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0548-RampFrictionIdentification/task-v1/env-1.0.7/windows/RampFrictionIdentification-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0548-RampFrictionIdentification/task-v1/env-1.0.7/windows/RampFrictionIdentification-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4078050,
+          "sha256": "b3e3bb73d5199406cd3f99a28db75449d6073340fc1b422610adb29af7311c4b",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "MagneticProbeSelection": {
+      "task_id": 549,
+      "task_name": "MagneticProbeSelection",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0549-MagneticProbeSelection/task-v1/env-1.0.7/linux/MagneticProbeSelection-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0549-MagneticProbeSelection/task-v1/env-1.0.7/linux/MagneticProbeSelection-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 4489175,
+          "sha256": "5463bded64172c7a53eae5e103574704aaca370781a46b39cfd1ff970cc562ec",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0549-MagneticProbeSelection/task-v1/env-1.0.7/windows/MagneticProbeSelection-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0549-MagneticProbeSelection/task-v1/env-1.0.7/windows/MagneticProbeSelection-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4072577,
+          "sha256": "a6d3fd3bc499229e419b8a7b76d6fcf199e7591236bc6214e77eff9eb95f1d13",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "OccludedCompartmentSearch": {
+      "task_id": 550,
+      "task_name": "OccludedCompartmentSearch",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0550-OccludedCompartmentSearch/task-v1/env-1.0.7/linux/OccludedCompartmentSearch-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0550-OccludedCompartmentSearch/task-v1/env-1.0.7/linux/OccludedCompartmentSearch-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 5233671,
+          "sha256": "54880e6b47575d29aa0ce0e7144df252c7a48a53e615a067e77a4a8e3017cfce",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0550-OccludedCompartmentSearch/task-v1/env-1.0.7/windows/OccludedCompartmentSearch-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0550-OccludedCompartmentSearch/task-v1/env-1.0.7/windows/OccludedCompartmentSearch-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4819016,
+          "sha256": "dffed3ce89470cdc80d18b872de1c7f2a4692e043f297fd2a3ae6d515a4bac03",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "ProtectedStackExtraction": {
+      "task_id": 551,
+      "task_name": "ProtectedStackExtraction",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0551-ProtectedStackExtraction/task-v1/env-1.0.7/linux/ProtectedStackExtraction-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0551-ProtectedStackExtraction/task-v1/env-1.0.7/linux/ProtectedStackExtraction-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 5011936,
+          "sha256": "a3d174932dcbebc42a15b4231fc1d2c8b47f1ee8f0a413f00d5a0039ddb3486f",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0551-ProtectedStackExtraction/task-v1/env-1.0.7/windows/ProtectedStackExtraction-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0551-ProtectedStackExtraction/task-v1/env-1.0.7/windows/ProtectedStackExtraction-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4595671,
+          "sha256": "a02269c5b154793baf3bfcfd1de72a111d6808be6617ca3af0a928d5988e134b",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "CleanThenNoTouchTransfer": {
+      "task_id": 552,
+      "task_name": "CleanThenNoTouchTransfer",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0552-CleanThenNoTouchTransfer/task-v1/env-1.0.7/linux/CleanThenNoTouchTransfer-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0552-CleanThenNoTouchTransfer/task-v1/env-1.0.7/linux/CleanThenNoTouchTransfer-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 5787007,
+          "sha256": "ea53bc13570ae8032f1fd220f6cdaccf286be09bc8949d93b4e2da9581ae566e",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0552-CleanThenNoTouchTransfer/task-v1/env-1.0.7/windows/CleanThenNoTouchTransfer-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0552-CleanThenNoTouchTransfer/task-v1/env-1.0.7/windows/CleanThenNoTouchTransfer-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 5353993,
+          "sha256": "6815fa47b1046e51a6a93cccce7e2c751bacc5ce58a9dc658198836a486912b0",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "WristViewRelocalization": {
+      "task_id": 553,
+      "task_name": "WristViewRelocalization",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0553-WristViewRelocalization/task-v1/env-1.0.7/linux/WristViewRelocalization-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0553-WristViewRelocalization/task-v1/env-1.0.7/linux/WristViewRelocalization-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 4476279,
+          "sha256": "36a3689f4ee0992a262cc932dcfedfd80025c3d64fb94467f585003aee492474",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0553-WristViewRelocalization/task-v1/env-1.0.7/windows/WristViewRelocalization-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0553-WristViewRelocalization/task-v1/env-1.0.7/windows/WristViewRelocalization-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4058218,
+          "sha256": "d6398ff14b5b4466cc139486645c22fd9f65f637ce9a56b811290d8fc07db590",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "MealLoadDoorInterlock": {
+      "task_id": 554,
+      "task_name": "MealLoadDoorInterlock",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0554-MealLoadDoorInterlock/task-v1/env-1.0.7/linux/MealLoadDoorInterlock-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0554-MealLoadDoorInterlock/task-v1/env-1.0.7/linux/MealLoadDoorInterlock-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 5487347,
+          "sha256": "fd32aa586df1fa4f8b9d9cb705e9f84a9f594933446591a98f49e2bfeb7866e9",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0554-MealLoadDoorInterlock/task-v1/env-1.0.7/windows/MealLoadDoorInterlock-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0554-MealLoadDoorInterlock/task-v1/env-1.0.7/windows/MealLoadDoorInterlock-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4912795,
+          "sha256": "5470af347e256a9cba8d3d8d9d6adf44e16b20db04ad5c8f9e860789e554f6a1",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "TwoAxisFaucetControl": {
+      "task_id": 555,
+      "task_name": "TwoAxisFaucetControl",
+      "task_version": "v1",
+      "env_version": "1.0.7",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0555-TwoAxisFaucetControl/task-v1/env-1.0.7/linux/TwoAxisFaucetControl-task-v1-env-1.0.7-linux.zip",
+          "path": "artifacts/tasks/0500-0599/0555-TwoAxisFaucetControl/task-v1/env-1.0.7/linux/TwoAxisFaucetControl-task-v1-env-1.0.7-linux.zip",
+          "size_bytes": 5054569,
+          "sha256": "827b546a384a9f4dede7ddf387503185535981aab55254fad55a7da6d6309105",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/b357e608edb3c0f985e2f352501e1f06b937fc09/artifacts/tasks/0500-0599/0555-TwoAxisFaucetControl/task-v1/env-1.0.7/windows/TwoAxisFaucetControl-task-v1-env-1.0.7-windows.zip",
+          "path": "artifacts/tasks/0500-0599/0555-TwoAxisFaucetControl/task-v1/env-1.0.7/windows/TwoAxisFaucetControl-task-v1-env-1.0.7-windows.zip",
+          "size_bytes": 4628076,
+          "sha256": "77c4259c1babbe8e35754319079a25c3a725421b6e9c73f43b9d3c94b8efa9ad",
           "archive_format": "zip"
         }
       }
