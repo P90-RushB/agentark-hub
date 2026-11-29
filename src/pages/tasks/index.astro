@@ -3,7 +3,7 @@ import TaskBrowser from "../../components/TaskBrowser.jsx";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { publishedTaskCount, taskEntries } from "../../lib/tasks.js";
 
-const taskItems = taskEntries.map((entry) => entry.listItem).reverse();
+const taskItems = taskEntries.map((entry) => entry.listItem);
 ---
 
 <BaseLayout title="Store">
