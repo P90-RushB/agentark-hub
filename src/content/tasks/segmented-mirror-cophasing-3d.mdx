@@ -15,11 +15,13 @@ coverFit: "contain"
 
 Estimate and correct alignment errors in a segmented mirror using images from a finite interferometer.
 
-Linux x86_64 is available for AgentArk 1.0.6. The Linux build passed the bundled startup calibration and a complete replay on all four qualified seeds.
-
 ## Start a session
 
-This task opens instances from a bundled seed catalog. Use group seed `1` to reproduce a validated Windows start. Pass `--group-seed 1` to the AgentArk debug CLI or set `group_seed=1` when calling `env.reset()`.
+This task opens instances from a bundled seed catalog. Use group seed `1` for a session verified on AgentArk 1.0.9. Match your graphics context to the current platform package's entry in the [HF task registry](https://huggingface.co/datasets/P90-RushB/AgentArk/blob/main/registry/tasks.jsonl).
+
+### Earlier qualification
+
+The AgentArk 1.0.6 Linux x86_64 package passed the bundled startup calibration and a complete replay on all four qualified seeds.
 
 ## Cover
 

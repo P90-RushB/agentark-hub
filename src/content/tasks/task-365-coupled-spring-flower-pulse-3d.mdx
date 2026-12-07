@@ -20,10 +20,6 @@ The cover shows the view after a gameplay action from the published Windows mod 
 
 ## Start a session
 
-This mod includes a task launcher. After extracting the platform ZIP, read `launch/LAUNCH.md` for the toolchain and startup command. Use `launch/launch_task.py` to prepare the requested instance and open AgentArk. The launcher preserves this task's original seeds, observations, and scoring.
-
-Starting a scored session also requires the authorized, hash-pinned ModelScope operator archive listed in `launch/LAUNCH.md`. The public download does not include that archive.
-
-The Linux verification used `--qualification-wall-timeout-s 1800`. The default is 240 seconds for each of two checks. This option changes how long startup waits for qualification, without changing in-game timing or scoring.
+Install the v2 Mod in AgentArk 1.0.9, then call `env.reset(task_name="Task365_CoupledSpringFlowerPulse3D")` to start a scored session. The archive contains the spring assemblies, and a group seed selects one deterministically.
 
 On a slow Linux host, the verified `--unity-ipc-timeout-s 1200` option gives Unity time to finish the original settling calculation after the last pulse. It changes only the communication wait, whose default is 180 seconds.
