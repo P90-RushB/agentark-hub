@@ -2,12 +2,12 @@
   "repo_id": "P90-RushB/AgentArk",
   "dataset_url": "https://huggingface.co/datasets/P90-RushB/AgentArk",
   "registry_created_at": "2026-09-19T13:48:12+00:00",
-  "registry_revision": "396561c589b9d0dd583768d08bf261a60917c917",
-  "manifest_sha256": "4d81fac6377317d45e2ea7a146493344132fa422ff60c4a38ed2e27f51d5e612",
+  "registry_revision": "f016eacbfd458729a8435400fbe8bb3bb02ce716",
+  "manifest_sha256": "d92d04135f41c7cc275d5fd535581c102d9b2290a830d96533281e0c3d80b52a",
   "registry_path": "registry/tasks.jsonl",
-  "registry_url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/396561c589b9d0dd583768d08bf261a60917c917/registry/tasks.jsonl",
-  "registry_sha256": "b6da6823fc7dedc84bb60146dd50b878672dedaee1c08950d7f7a15627d6b4f3",
-  "current_release": "env-1.0.8",
+  "registry_url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/f016eacbfd458729a8435400fbe8bb3bb02ce716/registry/tasks.jsonl",
+  "registry_sha256": "cf965f8560483bd5baebe64142847062ca8c6701ed8e6e6ec4d30d6243e6790a",
+  "current_release": "env-1.0.9",
   "tasks": {
     "MarbleStop": {
       "task_id": 0,
@@ -15142,6 +15142,142 @@
           "path": "artifacts/tasks/0500-0599/0598-DualOutputTheatreEscape3D/task-v1/env-1.0.8/windows/DualOutputTheatreEscape3D-task-v1-env-1.0.8-windows.zip",
           "size_bytes": 13427699,
           "sha256": "53df5660daf5c1044d7db057767a9c7efe9ef5c36765fe8314d220eb7f6a69d5",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "Task616_PassiveLevitatingTop3D": {
+      "task_id": 616,
+      "task_name": "Task616_PassiveLevitatingTop3D",
+      "task_version": "v1",
+      "env_version": "1.0.8",
+      "platforms": {
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/f016eacbfd458729a8435400fbe8bb3bb02ce716/artifacts/tasks/0600-0699/0616-Task616_PassiveLevitatingTop3D/task-v1/env-1.0.8/windows/Task616_PassiveLevitatingTop3D-task-v1-env-1.0.8-windows.zip",
+          "path": "artifacts/tasks/0600-0699/0616-Task616_PassiveLevitatingTop3D/task-v1/env-1.0.8/windows/Task616_PassiveLevitatingTop3D-task-v1-env-1.0.8-windows.zip",
+          "size_bytes": 1575184,
+          "sha256": "e49b47df9291cb0b15054687747ec002733d3c827c4b8064c2b5862546ef02bb",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "RopeWaveShapeRecovery3D": {
+      "task_id": 617,
+      "task_name": "RopeWaveShapeRecovery3D",
+      "task_version": "v2",
+      "env_version": "1.0.8",
+      "platforms": {
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/f016eacbfd458729a8435400fbe8bb3bb02ce716/artifacts/tasks/0600-0699/0617-RopeWaveShapeRecovery3D/task-v2/env-1.0.8/windows/RopeWaveShapeRecovery3D-task-v2-env-1.0.8-windows.zip",
+          "path": "artifacts/tasks/0600-0699/0617-RopeWaveShapeRecovery3D/task-v2/env-1.0.8/windows/RopeWaveShapeRecovery3D-task-v2-env-1.0.8-windows.zip",
+          "size_bytes": 196237,
+          "sha256": "f48c7077f4570c830683bbc866fd757c1f04a54be6ed7668b0e3027719e62c44",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "Task619_BrownianLoadLift3D": {
+      "task_id": 619,
+      "task_name": "Task619_BrownianLoadLift3D",
+      "task_version": "v7",
+      "env_version": "1.0.8",
+      "platforms": {
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/f016eacbfd458729a8435400fbe8bb3bb02ce716/artifacts/tasks/0600-0699/0619-Task619_BrownianLoadLift3D/task-v7/env-1.0.8/windows/Task619_BrownianLoadLift3D-task-v7-env-1.0.8-windows.zip",
+          "path": "artifacts/tasks/0600-0699/0619-Task619_BrownianLoadLift3D/task-v7/env-1.0.8/windows/Task619_BrownianLoadLift3D-task-v7-env-1.0.8-windows.zip",
+          "size_bytes": 2655838,
+          "sha256": "2866df17ec637398721fd422e608597a2d5710902eac9bbf7c89dff2c8eac3d5",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "Task622_LocalizedVibrationEnergy3D": {
+      "task_id": 622,
+      "task_name": "Task622_LocalizedVibrationEnergy3D",
+      "task_version": "v1",
+      "env_version": "1.0.8",
+      "platforms": {
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/f016eacbfd458729a8435400fbe8bb3bb02ce716/artifacts/tasks/0600-0699/0622-Task622_LocalizedVibrationEnergy3D/task-v1/env-1.0.8/windows/Task622_LocalizedVibrationEnergy3D-task-v1-env-1.0.8-windows.zip",
+          "path": "artifacts/tasks/0600-0699/0622-Task622_LocalizedVibrationEnergy3D/task-v1/env-1.0.8/windows/Task622_LocalizedVibrationEnergy3D-task-v1-env-1.0.8-windows.zip",
+          "size_bytes": 1448498,
+          "sha256": "62746bbb75a39b2586449ec08b89d59e15a432c05d1242c1716610b897314cea",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "LocalFlockWallPassage3D": {
+      "task_id": 627,
+      "task_name": "LocalFlockWallPassage3D",
+      "task_version": "v5",
+      "env_version": "1.0.8",
+      "platforms": {
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/f016eacbfd458729a8435400fbe8bb3bb02ce716/artifacts/tasks/0600-0699/0627-LocalFlockWallPassage3D/task-v5/env-1.0.8/windows/LocalFlockWallPassage3D-task-v5-env-1.0.8-windows.zip",
+          "path": "artifacts/tasks/0600-0699/0627-LocalFlockWallPassage3D/task-v5/env-1.0.8/windows/LocalFlockWallPassage3D-task-v5-env-1.0.8-windows.zip",
+          "size_bytes": 915462,
+          "sha256": "7be23c9752b84d1d3de847edddf4c24fcaa9e30c3fbb639f139152c9ed19d5bc",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "AcousticBeadLevitation3D": {
+      "task_id": 628,
+      "task_name": "AcousticBeadLevitation3D",
+      "task_version": "v8",
+      "env_version": "1.0.8",
+      "platforms": {
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/f016eacbfd458729a8435400fbe8bb3bb02ce716/artifacts/tasks/0600-0699/0628-AcousticBeadLevitation3D/task-v8/env-1.0.8/windows/AcousticBeadLevitation3D-task-v8-env-1.0.8-windows.zip",
+          "path": "artifacts/tasks/0600-0699/0628-AcousticBeadLevitation3D/task-v8/env-1.0.8/windows/AcousticBeadLevitation3D-task-v8-env-1.0.8-windows.zip",
+          "size_bytes": 2553567,
+          "sha256": "6cd84445fd1d230b8f29a23438868b8e14b42e7a43fb0e2b80cf0b15dca799a4",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "Cohesive Cluster Split 3D": {
+      "task_id": 629,
+      "task_name": "Cohesive Cluster Split 3D",
+      "task_version": "v7",
+      "env_version": "1.0.8",
+      "platforms": {
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/f016eacbfd458729a8435400fbe8bb3bb02ce716/artifacts/tasks/0600-0699/0629-CohesiveClusterSplit3D/task-v7/env-1.0.8/windows/CohesiveClusterSplit3D-task-v7-env-1.0.8-windows.zip",
+          "path": "artifacts/tasks/0600-0699/0629-CohesiveClusterSplit3D/task-v7/env-1.0.8/windows/CohesiveClusterSplit3D-task-v7-env-1.0.8-windows.zip",
+          "size_bytes": 1200082,
+          "sha256": "f4327d6fad0389e64161dfb8746b24aa3c3d5351484865500143026287d74901",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "Task630_FoamBridgeExtraction3D": {
+      "task_id": 630,
+      "task_name": "Task630_FoamBridgeExtraction3D",
+      "task_version": "v1",
+      "env_version": "1.0.8",
+      "platforms": {
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/f016eacbfd458729a8435400fbe8bb3bb02ce716/artifacts/tasks/0600-0699/0630-Task630_FoamBridgeExtraction3D/task-v1/env-1.0.8/windows/Task630_FoamBridgeExtraction3D-task-v1-env-1.0.8-windows.zip",
+          "path": "artifacts/tasks/0600-0699/0630-Task630_FoamBridgeExtraction3D/task-v1/env-1.0.8/windows/Task630_FoamBridgeExtraction3D-task-v1-env-1.0.8-windows.zip",
+          "size_bytes": 1156701,
+          "sha256": "94579674d8bba9d846b22944a5e5e4eab81e0a310cab53ea3e29a08f44f718cf",
           "archive_format": "zip"
         }
       }
