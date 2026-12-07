@@ -2,11 +2,11 @@
   "repo_id": "P90-RushB/AgentArk",
   "dataset_url": "https://huggingface.co/datasets/P90-RushB/AgentArk",
   "registry_created_at": "2026-09-19T13:48:12+00:00",
-  "registry_revision": "f016eacbfd458729a8435400fbe8bb3bb02ce716",
-  "manifest_sha256": "d92d04135f41c7cc275d5fd535581c102d9b2290a830d96533281e0c3d80b52a",
+  "registry_revision": "fc57eb807c1cc2edd01b74955053d22dd14e95f0",
+  "manifest_sha256": "029421052a44f249b0ad59598482ef52fccba1f0f6ae655177ed977a172424e4",
   "registry_path": "registry/tasks.jsonl",
-  "registry_url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/f016eacbfd458729a8435400fbe8bb3bb02ce716/registry/tasks.jsonl",
-  "registry_sha256": "cf965f8560483bd5baebe64142847062ca8c6701ed8e6e6ec4d30d6243e6790a",
+  "registry_url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/registry/tasks.jsonl",
+  "registry_sha256": "f1f8cae5c17aba4a72a64d117db6197c15f0e667b3df90592a1595b915d090c4",
   "current_release": "env-1.0.9",
   "tasks": {
     "MarbleStop": {
@@ -9143,25 +9143,25 @@
     "Task362_LayeredHillsideFireControl3D": {
       "task_id": 362,
       "task_name": "Task362_LayeredHillsideFireControl3D",
-      "task_version": "v1",
-      "env_version": "1.0.6",
+      "task_version": "v2",
+      "env_version": "1.0.9",
       "platforms": {
         "linux": {
           "label": "Linux",
           "platform": "linux",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0300-0399/0362-Task362_LayeredHillsideFireControl3D/task-v1/env-1.0.6/linux/Task362_LayeredHillsideFireControl3D-task-v1-env-1.0.6-linux.zip",
-          "path": "artifacts/tasks/0300-0399/0362-Task362_LayeredHillsideFireControl3D/task-v1/env-1.0.6/linux/Task362_LayeredHillsideFireControl3D-task-v1-env-1.0.6-linux.zip",
-          "size_bytes": 6541340,
-          "sha256": "f61812883c252a55e4f1c4d8ae3a9fa1bcb2b4e155559efb268d50e2860f303c",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0300-0399/0362-Task362_LayeredHillsideFireControl3D/task-v2/env-1.0.9/linux/Task362_LayeredHillsideFireControl3D-task-v2-env-1.0.9-linux.zip",
+          "path": "artifacts/tasks/0300-0399/0362-Task362_LayeredHillsideFireControl3D/task-v2/env-1.0.9/linux/Task362_LayeredHillsideFireControl3D-task-v2-env-1.0.9-linux.zip",
+          "size_bytes": 6300291,
+          "sha256": "824ffca26718aca3fe9e278166a1db110f33f105e356923c2beed89702709328",
           "archive_format": "zip"
         },
         "windows": {
           "label": "Windows",
           "platform": "windows",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0300-0399/0362-Task362_LayeredHillsideFireControl3D/task-v1/env-1.0.6/windows/Task362_LayeredHillsideFireControl3D-task-v1-env-1.0.6-windows.zip",
-          "path": "artifacts/tasks/0300-0399/0362-Task362_LayeredHillsideFireControl3D/task-v1/env-1.0.6/windows/Task362_LayeredHillsideFireControl3D-task-v1-env-1.0.6-windows.zip",
-          "size_bytes": 5587593,
-          "sha256": "f391748090bb999d0886ba1cba0eadefbaf31aa037b4013f550554f484766199",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0300-0399/0362-Task362_LayeredHillsideFireControl3D/task-v2/env-1.0.9/windows/Task362_LayeredHillsideFireControl3D-task-v2-env-1.0.9-windows.zip",
+          "path": "artifacts/tasks/0300-0399/0362-Task362_LayeredHillsideFireControl3D/task-v2/env-1.0.9/windows/Task362_LayeredHillsideFireControl3D-task-v2-env-1.0.9-windows.zip",
+          "size_bytes": 5346467,
+          "sha256": "5e1676ed2e1ed9644f3ec42ad9fded95abc740bb6d03b0893f855da7de1307e0",
           "archive_format": "zip"
         }
       }
@@ -9169,25 +9169,25 @@
     "Task363_TwoLampGuaranteedTrackSearch3D": {
       "task_id": 363,
       "task_name": "Task363_TwoLampGuaranteedTrackSearch3D",
-      "task_version": "v1",
-      "env_version": "1.0.6",
+      "task_version": "v2",
+      "env_version": "1.0.9",
       "platforms": {
         "linux": {
           "label": "Linux",
           "platform": "linux",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0300-0399/0363-Task363_TwoLampGuaranteedTrackSearch3D/task-v1/env-1.0.6/linux/Task363_TwoLampGuaranteedTrackSearch3D-task-v1-env-1.0.6-linux.zip",
-          "path": "artifacts/tasks/0300-0399/0363-Task363_TwoLampGuaranteedTrackSearch3D/task-v1/env-1.0.6/linux/Task363_TwoLampGuaranteedTrackSearch3D-task-v1-env-1.0.6-linux.zip",
-          "size_bytes": 15486818,
-          "sha256": "84cdedd5c1f2dda26a4807efea492e8bcc89071b9d172b6250ceae1ad53b5ce5",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0300-0399/0363-Task363_TwoLampGuaranteedTrackSearch3D/task-v2/env-1.0.9/linux/Task363_TwoLampGuaranteedTrackSearch3D-task-v2-env-1.0.9-linux.zip",
+          "path": "artifacts/tasks/0300-0399/0363-Task363_TwoLampGuaranteedTrackSearch3D/task-v2/env-1.0.9/linux/Task363_TwoLampGuaranteedTrackSearch3D-task-v2-env-1.0.9-linux.zip",
+          "size_bytes": 10038677,
+          "sha256": "1a4f861571b4c23504845efb56a9872e48752d948941a4210a3340a6e7f667fd",
           "archive_format": "zip"
         },
         "windows": {
           "label": "Windows",
           "platform": "windows",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0300-0399/0363-Task363_TwoLampGuaranteedTrackSearch3D/task-v1/env-1.0.6/windows/Task363_TwoLampGuaranteedTrackSearch3D-task-v1-env-1.0.6-windows.zip",
-          "path": "artifacts/tasks/0300-0399/0363-Task363_TwoLampGuaranteedTrackSearch3D/task-v1/env-1.0.6/windows/Task363_TwoLampGuaranteedTrackSearch3D-task-v1-env-1.0.6-windows.zip",
-          "size_bytes": 14076328,
-          "sha256": "f176dae1ef8c53fe61dfeefc8039398d5cb7f966dea67fa363702c6d8746e1c7",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0300-0399/0363-Task363_TwoLampGuaranteedTrackSearch3D/task-v2/env-1.0.9/windows/Task363_TwoLampGuaranteedTrackSearch3D-task-v2-env-1.0.9-windows.zip",
+          "path": "artifacts/tasks/0300-0399/0363-Task363_TwoLampGuaranteedTrackSearch3D/task-v2/env-1.0.9/windows/Task363_TwoLampGuaranteedTrackSearch3D-task-v2-env-1.0.9-windows.zip",
+          "size_bytes": 8640324,
+          "sha256": "c2a0f74bc7fd1a311fdb10072af69ed113aff58a8b49c8ebea01765225739798",
           "archive_format": "zip"
         }
       }
@@ -9195,25 +9195,25 @@
     "Task364_PrescribedSteppingBalance3D": {
       "task_id": 364,
       "task_name": "Task364_PrescribedSteppingBalance3D",
-      "task_version": "v1",
-      "env_version": "1.0.6",
+      "task_version": "v2",
+      "env_version": "1.0.9",
       "platforms": {
         "linux": {
           "label": "Linux",
           "platform": "linux",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0300-0399/0364-Task364_PrescribedSteppingBalance3D/task-v1/env-1.0.6/linux/Task364_PrescribedSteppingBalance3D-task-v1-env-1.0.6-linux.zip",
-          "path": "artifacts/tasks/0300-0399/0364-Task364_PrescribedSteppingBalance3D/task-v1/env-1.0.6/linux/Task364_PrescribedSteppingBalance3D-task-v1-env-1.0.6-linux.zip",
-          "size_bytes": 3864137,
-          "sha256": "88449393bd63b48b3471b1eb33f0934b529c9e598a7b114a41ac769ad034c43c",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0300-0399/0364-Task364_PrescribedSteppingBalance3D/task-v2/env-1.0.9/linux/Task364_PrescribedSteppingBalance3D-task-v2-env-1.0.9-linux.zip",
+          "path": "artifacts/tasks/0300-0399/0364-Task364_PrescribedSteppingBalance3D/task-v2/env-1.0.9/linux/Task364_PrescribedSteppingBalance3D-task-v2-env-1.0.9-linux.zip",
+          "size_bytes": 3660716,
+          "sha256": "91e5ec2c2ee34a8a9757483b15e3371803e9e92ab643a349281b5a9984173d42",
           "archive_format": "zip"
         },
         "windows": {
           "label": "Windows",
           "platform": "windows",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0300-0399/0364-Task364_PrescribedSteppingBalance3D/task-v1/env-1.0.6/windows/Task364_PrescribedSteppingBalance3D-task-v1-env-1.0.6-windows.zip",
-          "path": "artifacts/tasks/0300-0399/0364-Task364_PrescribedSteppingBalance3D/task-v1/env-1.0.6/windows/Task364_PrescribedSteppingBalance3D-task-v1-env-1.0.6-windows.zip",
-          "size_bytes": 2490943,
-          "sha256": "1d4c559ad6ce4624a9dd620ec4c26ccdb860da7f1fb005d777f75edfab53a00b",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0300-0399/0364-Task364_PrescribedSteppingBalance3D/task-v2/env-1.0.9/windows/Task364_PrescribedSteppingBalance3D-task-v2-env-1.0.9-windows.zip",
+          "path": "artifacts/tasks/0300-0399/0364-Task364_PrescribedSteppingBalance3D/task-v2/env-1.0.9/windows/Task364_PrescribedSteppingBalance3D-task-v2-env-1.0.9-windows.zip",
+          "size_bytes": 2261920,
+          "sha256": "230e813620308c7248030686f48f2cd98588ff5544c867539dc62306cc088440",
           "archive_format": "zip"
         }
       }
@@ -9221,25 +9221,25 @@
     "Task365_CoupledSpringFlowerPulse3D": {
       "task_id": 365,
       "task_name": "Task365_CoupledSpringFlowerPulse3D",
-      "task_version": "v1",
-      "env_version": "1.0.6",
+      "task_version": "v2",
+      "env_version": "1.0.9",
       "platforms": {
         "linux": {
           "label": "Linux",
           "platform": "linux",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0300-0399/0365-Task365_CoupledSpringFlowerPulse3D/task-v1/env-1.0.6/linux/Task365_CoupledSpringFlowerPulse3D-task-v1-env-1.0.6-linux.zip",
-          "path": "artifacts/tasks/0300-0399/0365-Task365_CoupledSpringFlowerPulse3D/task-v1/env-1.0.6/linux/Task365_CoupledSpringFlowerPulse3D-task-v1-env-1.0.6-linux.zip",
-          "size_bytes": 18091674,
-          "sha256": "075d92dd3932b7e01bcb237f76001d7b3ce6186218e2451c12eccec92051985e",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0300-0399/0365-Task365_CoupledSpringFlowerPulse3D/task-v2/env-1.0.9/linux/Task365_CoupledSpringFlowerPulse3D-task-v2-env-1.0.9-linux.zip",
+          "path": "artifacts/tasks/0300-0399/0365-Task365_CoupledSpringFlowerPulse3D/task-v2/env-1.0.9/linux/Task365_CoupledSpringFlowerPulse3D-task-v2-env-1.0.9-linux.zip",
+          "size_bytes": 18069090,
+          "sha256": "c2e27975d42eeffe9f5f5ad21126e98281f3b999445243687293c4989c8a0dfc",
           "archive_format": "zip"
         },
         "windows": {
           "label": "Windows",
           "platform": "windows",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0300-0399/0365-Task365_CoupledSpringFlowerPulse3D/task-v1/env-1.0.6/windows/Task365_CoupledSpringFlowerPulse3D-task-v1-env-1.0.6-windows.zip",
-          "path": "artifacts/tasks/0300-0399/0365-Task365_CoupledSpringFlowerPulse3D/task-v1/env-1.0.6/windows/Task365_CoupledSpringFlowerPulse3D-task-v1-env-1.0.6-windows.zip",
-          "size_bytes": 16696681,
-          "sha256": "19084965b02a9167dce721a71097ae431612e0d3c60d9629b5bba2b7319f810c",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0300-0399/0365-Task365_CoupledSpringFlowerPulse3D/task-v2/env-1.0.9/windows/Task365_CoupledSpringFlowerPulse3D-task-v2-env-1.0.9-windows.zip",
+          "path": "artifacts/tasks/0300-0399/0365-Task365_CoupledSpringFlowerPulse3D/task-v2/env-1.0.9/windows/Task365_CoupledSpringFlowerPulse3D-task-v2-env-1.0.9-windows.zip",
+          "size_bytes": 16655415,
+          "sha256": "9aa536d649a11fd29be8108b56e3957b15cbadd5ef91a7a679c40201dc4aa80f",
           "archive_format": "zip"
         }
       }
@@ -9871,25 +9871,25 @@
     "LoadedFrameMaintenance3D": {
       "task_id": 391,
       "task_name": "LoadedFrameMaintenance3D",
-      "task_version": "1.0",
-      "env_version": "1.0.6",
+      "task_version": "1.1",
+      "env_version": "1.0.9",
       "platforms": {
         "linux": {
           "label": "Linux",
           "platform": "linux",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0300-0399/0391-LoadedFrameMaintenance3D/task-1.0/env-1.0.6/linux/LoadedFrameMaintenance3D-task-1.0-env-1.0.6-linux.zip",
-          "path": "artifacts/tasks/0300-0399/0391-LoadedFrameMaintenance3D/task-1.0/env-1.0.6/linux/LoadedFrameMaintenance3D-task-1.0-env-1.0.6-linux.zip",
-          "size_bytes": 25396894,
-          "sha256": "222955f025aeadf91f664e9797a6abbdcfc96e5c00ec6b0be2574749c2fc6c54",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0300-0399/0391-LoadedFrameMaintenance3D/task-1.1/env-1.0.9/linux/LoadedFrameMaintenance3D-task-1.1-env-1.0.9-linux.zip",
+          "path": "artifacts/tasks/0300-0399/0391-LoadedFrameMaintenance3D/task-1.1/env-1.0.9/linux/LoadedFrameMaintenance3D-task-1.1-env-1.0.9-linux.zip",
+          "size_bytes": 25392243,
+          "sha256": "1e879474c56b2c26dd0482e7fb08ba56c463d7a8b1b2f79041eac8500994957e",
           "archive_format": "zip"
         },
         "windows": {
           "label": "Windows",
           "platform": "windows",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0300-0399/0391-LoadedFrameMaintenance3D/task-1.0/env-1.0.6/windows/LoadedFrameMaintenance3D-task-1.0-env-1.0.6-windows.zip",
-          "path": "artifacts/tasks/0300-0399/0391-LoadedFrameMaintenance3D/task-1.0/env-1.0.6/windows/LoadedFrameMaintenance3D-task-1.0-env-1.0.6-windows.zip",
-          "size_bytes": 24419034,
-          "sha256": "ece9a49ae2237f1c8fecdb3b075bb5c872ea7856cbad03abedecaed75ecef4ff",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0300-0399/0391-LoadedFrameMaintenance3D/task-1.1/env-1.0.9/windows/LoadedFrameMaintenance3D-task-1.1-env-1.0.9-windows.zip",
+          "path": "artifacts/tasks/0300-0399/0391-LoadedFrameMaintenance3D/task-1.1/env-1.0.9/windows/LoadedFrameMaintenance3D-task-1.1-env-1.0.9-windows.zip",
+          "size_bytes": 24414286,
+          "sha256": "5d24d499d3a35dcab4179ccd73b0e9921dc86c89ac3dae18972e2add0e1a2032",
           "archive_format": "zip"
         }
       }
@@ -9975,25 +9975,25 @@
     "ExcitableShellQuiescence3D": {
       "task_id": 395,
       "task_name": "ExcitableShellQuiescence3D",
-      "task_version": "1.0",
-      "env_version": "1.0.6",
+      "task_version": "v3",
+      "env_version": "1.0.9",
       "platforms": {
         "linux": {
           "label": "Linux",
           "platform": "linux",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0300-0399/0395-ExcitableShellQuiescence3D/task-1.0/env-1.0.6/linux/ExcitableShellQuiescence3D-task-1.0-env-1.0.6-linux.zip",
-          "path": "artifacts/tasks/0300-0399/0395-ExcitableShellQuiescence3D/task-1.0/env-1.0.6/linux/ExcitableShellQuiescence3D-task-1.0-env-1.0.6-linux.zip",
-          "size_bytes": 343269921,
-          "sha256": "37805ae7386a1f19cbc9c366cc086d4a7c67dd0c126a4ae92e69d91721e6bebf",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0300-0399/0395-ExcitableShellQuiescence3D/task-v3/env-1.0.9/linux/ExcitableShellQuiescence3D-task-v3-env-1.0.9-linux.zip",
+          "path": "artifacts/tasks/0300-0399/0395-ExcitableShellQuiescence3D/task-v3/env-1.0.9/linux/ExcitableShellQuiescence3D-task-v3-env-1.0.9-linux.zip",
+          "size_bytes": 344346127,
+          "sha256": "8049f7b8a77c824987c37eaee33d2b4c809661c39f405580e86f106c6cb14ba2",
           "archive_format": "zip"
         },
         "windows": {
           "label": "Windows",
           "platform": "windows",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0300-0399/0395-ExcitableShellQuiescence3D/task-1.0/env-1.0.6/windows/ExcitableShellQuiescence3D-task-1.0-env-1.0.6-windows.zip",
-          "path": "artifacts/tasks/0300-0399/0395-ExcitableShellQuiescence3D/task-1.0/env-1.0.6/windows/ExcitableShellQuiescence3D-task-1.0-env-1.0.6-windows.zip",
-          "size_bytes": 342357944,
-          "sha256": "e728a4839327965fd976c74cb7a855b1e978054e08979a6715c1e499e5a7a449",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0300-0399/0395-ExcitableShellQuiescence3D/task-v3/env-1.0.9/windows/ExcitableShellQuiescence3D-task-v3-env-1.0.9-windows.zip",
+          "path": "artifacts/tasks/0300-0399/0395-ExcitableShellQuiescence3D/task-v3/env-1.0.9/windows/ExcitableShellQuiescence3D-task-v3-env-1.0.9-windows.zip",
+          "size_bytes": 342395880,
+          "sha256": "9a4f0addd21ce72bef35aff42188808d2c92d87588d8c9238ee57514800c3d08",
           "archive_format": "zip"
         }
       }
@@ -10027,25 +10027,25 @@
     "PeriodicVolumeMixing3D": {
       "task_id": 397,
       "task_name": "PeriodicVolumeMixing3D",
-      "task_version": "v1",
-      "env_version": "1.0.6",
+      "task_version": "v3",
+      "env_version": "1.0.9",
       "platforms": {
         "linux": {
           "label": "Linux",
           "platform": "linux",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0300-0399/0397-PeriodicVolumeMixing3D/task-v1/env-1.0.6/linux/PeriodicVolumeMixing3D-task-v1-env-1.0.6-linux.zip",
-          "path": "artifacts/tasks/0300-0399/0397-PeriodicVolumeMixing3D/task-v1/env-1.0.6/linux/PeriodicVolumeMixing3D-task-v1-env-1.0.6-linux.zip",
-          "size_bytes": 2430986,
-          "sha256": "47aa2c554dd476e223adecaa4a073bb88d7e9410165b35ee6a3e5acaf6d82bc5",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0300-0399/0397-PeriodicVolumeMixing3D/task-v3/env-1.0.9/linux/PeriodicVolumeMixing3D-task-v3-env-1.0.9-linux.zip",
+          "path": "artifacts/tasks/0300-0399/0397-PeriodicVolumeMixing3D/task-v3/env-1.0.9/linux/PeriodicVolumeMixing3D-task-v3-env-1.0.9-linux.zip",
+          "size_bytes": 2431317,
+          "sha256": "6c6d99d1aa7973004e2e7ae294430a8d7ae03b9af0573929521bf9c24498fb44",
           "archive_format": "zip"
         },
         "windows": {
           "label": "Windows",
           "platform": "windows",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0300-0399/0397-PeriodicVolumeMixing3D/task-v1/env-1.0.6/windows/PeriodicVolumeMixing3D-task-v1-env-1.0.6-windows.zip",
-          "path": "artifacts/tasks/0300-0399/0397-PeriodicVolumeMixing3D/task-v1/env-1.0.6/windows/PeriodicVolumeMixing3D-task-v1-env-1.0.6-windows.zip",
-          "size_bytes": 1540932,
-          "sha256": "e21e37855f8716a3c1ae11e5a201a7a12fb7134d71d6577ab4a4ccfa41b92ca7",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0300-0399/0397-PeriodicVolumeMixing3D/task-v3/env-1.0.9/windows/PeriodicVolumeMixing3D-task-v3-env-1.0.9-windows.zip",
+          "path": "artifacts/tasks/0300-0399/0397-PeriodicVolumeMixing3D/task-v3/env-1.0.9/windows/PeriodicVolumeMixing3D-task-v3-env-1.0.9-windows.zip",
+          "size_bytes": 1541013,
+          "sha256": "8dcf57c1f2a296f3de38cd5fa0a9023b614c31ced11dbac32812f53759030a49",
           "archive_format": "zip"
         }
       }
@@ -10053,25 +10053,25 @@
     "ArticulatedSwimmer3D": {
       "task_id": 398,
       "task_name": "ArticulatedSwimmer3D",
-      "task_version": "1.0",
-      "env_version": "1.0.6",
+      "task_version": "v3",
+      "env_version": "1.0.9",
       "platforms": {
         "linux": {
           "label": "Linux",
           "platform": "linux",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0300-0399/0398-ArticulatedSwimmer3D/task-1.0/env-1.0.6/linux/ArticulatedSwimmer3D-task-1.0-env-1.0.6-linux.zip",
-          "path": "artifacts/tasks/0300-0399/0398-ArticulatedSwimmer3D/task-1.0/env-1.0.6/linux/ArticulatedSwimmer3D-task-1.0-env-1.0.6-linux.zip",
-          "size_bytes": 24290051,
-          "sha256": "42d46ff11eb816e0ce2bbac9f151a506c42bd487c7aa77be2f3980de06875227",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0300-0399/0398-ArticulatedSwimmer3D/task-v3/env-1.0.9/linux/ArticulatedSwimmer3D-task-v3-env-1.0.9-linux.zip",
+          "path": "artifacts/tasks/0300-0399/0398-ArticulatedSwimmer3D/task-v3/env-1.0.9/linux/ArticulatedSwimmer3D-task-v3-env-1.0.9-linux.zip",
+          "size_bytes": 24293135,
+          "sha256": "9c6fbb7b9e2ca8ad4a6ddcc2d31b9a8070b9fb296e7e343cf0a89b8f37002367",
           "archive_format": "zip"
         },
         "windows": {
           "label": "Windows",
           "platform": "windows",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0300-0399/0398-ArticulatedSwimmer3D/task-1.0/env-1.0.6/windows/ArticulatedSwimmer3D-task-1.0-env-1.0.6-windows.zip",
-          "path": "artifacts/tasks/0300-0399/0398-ArticulatedSwimmer3D/task-1.0/env-1.0.6/windows/ArticulatedSwimmer3D-task-1.0-env-1.0.6-windows.zip",
-          "size_bytes": 23759127,
-          "sha256": "3c7e6ea5f57bb7ffaff510f9cf822fd741a2eeca5a67d6e61a8ae02d86ad45c7",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0300-0399/0398-ArticulatedSwimmer3D/task-v3/env-1.0.9/windows/ArticulatedSwimmer3D-task-v3-env-1.0.9-windows.zip",
+          "path": "artifacts/tasks/0300-0399/0398-ArticulatedSwimmer3D/task-v3/env-1.0.9/windows/ArticulatedSwimmer3D-task-v3-env-1.0.9-windows.zip",
+          "size_bytes": 23339418,
+          "sha256": "7669bca739324caa10f94e052041873df93984719c8d55efef19faeb2e9ad97b",
           "archive_format": "zip"
         }
       }
@@ -10079,25 +10079,25 @@
     "CooperativeInterlockingDisassembly3D": {
       "task_id": 399,
       "task_name": "CooperativeInterlockingDisassembly3D",
-      "task_version": "v1",
-      "env_version": "1.0.6",
+      "task_version": "v2",
+      "env_version": "1.0.9",
       "platforms": {
         "linux": {
           "label": "Linux",
           "platform": "linux",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0300-0399/0399-CooperativeInterlockingDisassembly3D/task-v1/env-1.0.6/linux/CooperativeInterlockingDisassembly3D-task-v1-env-1.0.6-linux.zip",
-          "path": "artifacts/tasks/0300-0399/0399-CooperativeInterlockingDisassembly3D/task-v1/env-1.0.6/linux/CooperativeInterlockingDisassembly3D-task-v1-env-1.0.6-linux.zip",
-          "size_bytes": 2394503,
-          "sha256": "328891e56a28bea8a1e921335e7d42d33f398e3bf1232171ef5620a59b03d664",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0300-0399/0399-CooperativeInterlockingDisassembly3D/task-v2/env-1.0.9/linux/CooperativeInterlockingDisassembly3D-task-v2-env-1.0.9-linux.zip",
+          "path": "artifacts/tasks/0300-0399/0399-CooperativeInterlockingDisassembly3D/task-v2/env-1.0.9/linux/CooperativeInterlockingDisassembly3D-task-v2-env-1.0.9-linux.zip",
+          "size_bytes": 2387260,
+          "sha256": "02a49a6749706839a0ca2ca31887cb376f5506f88c6b4885adf189721482f571",
           "archive_format": "zip"
         },
         "windows": {
           "label": "Windows",
           "platform": "windows",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0300-0399/0399-CooperativeInterlockingDisassembly3D/task-v1/env-1.0.6/windows/CooperativeInterlockingDisassembly3D-task-v1-env-1.0.6-windows.zip",
-          "path": "artifacts/tasks/0300-0399/0399-CooperativeInterlockingDisassembly3D/task-v1/env-1.0.6/windows/CooperativeInterlockingDisassembly3D-task-v1-env-1.0.6-windows.zip",
-          "size_bytes": 1010601,
-          "sha256": "1e9abf537313d58a87d4dc3132e5ea4c31485f697afc4ee9bfb0a13d0aa211d9",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0300-0399/0399-CooperativeInterlockingDisassembly3D/task-v2/env-1.0.9/windows/CooperativeInterlockingDisassembly3D-task-v2-env-1.0.9-windows.zip",
+          "path": "artifacts/tasks/0300-0399/0399-CooperativeInterlockingDisassembly3D/task-v2/env-1.0.9/windows/CooperativeInterlockingDisassembly3D-task-v2-env-1.0.9-windows.zip",
+          "size_bytes": 1005581,
+          "sha256": "581a5e97488749944a9d6d3c04cf3cae242d1496f9bd6d47ee51cd16935c0d99",
           "archive_format": "zip"
         }
       }
@@ -10131,25 +10131,25 @@
     "SegmentedMirrorCophasing3D": {
       "task_id": 401,
       "task_name": "SegmentedMirrorCophasing3D",
-      "task_version": "v1",
-      "env_version": "1.0.6",
+      "task_version": "v2",
+      "env_version": "1.0.9",
       "platforms": {
         "linux": {
           "label": "Linux",
           "platform": "linux",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0400-0499/0401-SegmentedMirrorCophasing3D/task-v1/env-1.0.6/linux/SegmentedMirrorCophasing3D-task-v1-env-1.0.6-linux.zip",
-          "path": "artifacts/tasks/0400-0499/0401-SegmentedMirrorCophasing3D/task-v1/env-1.0.6/linux/SegmentedMirrorCophasing3D-task-v1-env-1.0.6-linux.zip",
-          "size_bytes": 6021081,
-          "sha256": "c86b5816525107cbcf52817a88cfd42f5e79315010bd76e1a3f4041c0ab9d7bb",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0400-0499/0401-SegmentedMirrorCophasing3D/task-v2/env-1.0.9/linux/SegmentedMirrorCophasing3D-task-v2-env-1.0.9-linux.zip",
+          "path": "artifacts/tasks/0400-0499/0401-SegmentedMirrorCophasing3D/task-v2/env-1.0.9/linux/SegmentedMirrorCophasing3D-task-v2-env-1.0.9-linux.zip",
+          "size_bytes": 6021888,
+          "sha256": "12694e85cb5d68d0b15c872171b470a74c75fae7c7b8ee6ca5ab2d90f0c4081f",
           "archive_format": "zip"
         },
         "windows": {
           "label": "Windows",
           "platform": "windows",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0400-0499/0401-SegmentedMirrorCophasing3D/task-v1/env-1.0.6/windows/SegmentedMirrorCophasing3D-task-v1-env-1.0.6-windows.zip",
-          "path": "artifacts/tasks/0400-0499/0401-SegmentedMirrorCophasing3D/task-v1/env-1.0.6/windows/SegmentedMirrorCophasing3D-task-v1-env-1.0.6-windows.zip",
-          "size_bytes": 5064209,
-          "sha256": "b2b7b5efbdde3bb5f35d8834fd757fe080c726d44ce22b61fb1128f0da1547bf",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0400-0499/0401-SegmentedMirrorCophasing3D/task-v2/env-1.0.9/windows/SegmentedMirrorCophasing3D-task-v2-env-1.0.9-windows.zip",
+          "path": "artifacts/tasks/0400-0499/0401-SegmentedMirrorCophasing3D/task-v2/env-1.0.9/windows/SegmentedMirrorCophasing3D-task-v2-env-1.0.9-windows.zip",
+          "size_bytes": 5064294,
+          "sha256": "409cdb92af65419226c4b516675bab13f03f332cced343c8560af3bc34a45b90",
           "archive_format": "zip"
         }
       }
@@ -10157,25 +10157,25 @@
     "DelayedScentTracking3D": {
       "task_id": 402,
       "task_name": "DelayedScentTracking3D",
-      "task_version": "v1",
-      "env_version": "1.0.6",
+      "task_version": "v2",
+      "env_version": "1.0.9",
       "platforms": {
         "linux": {
           "label": "Linux",
           "platform": "linux",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0400-0499/0402-DelayedScentTracking3D/task-v1/env-1.0.6/linux/DelayedScentTracking3D-task-v1-env-1.0.6-linux.zip",
-          "path": "artifacts/tasks/0400-0499/0402-DelayedScentTracking3D/task-v1/env-1.0.6/linux/DelayedScentTracking3D-task-v1-env-1.0.6-linux.zip",
-          "size_bytes": 4044487,
-          "sha256": "55f189c1c46c34df9c743bfbaad4ec1e13dbbc767213ed06116b74c91967f7a8",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0400-0499/0402-DelayedScentTracking3D/task-v2/env-1.0.9/linux/DelayedScentTracking3D-task-v2-env-1.0.9-linux.zip",
+          "path": "artifacts/tasks/0400-0499/0402-DelayedScentTracking3D/task-v2/env-1.0.9/linux/DelayedScentTracking3D-task-v2-env-1.0.9-linux.zip",
+          "size_bytes": 4044570,
+          "sha256": "bd57dce5e543bcef45687954ccec7907cc13f47ade4dfe863235dd74327a53bc",
           "archive_format": "zip"
         },
         "windows": {
           "label": "Windows",
           "platform": "windows",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0400-0499/0402-DelayedScentTracking3D/task-v1/env-1.0.6/windows/DelayedScentTracking3D-task-v1-env-1.0.6-windows.zip",
-          "path": "artifacts/tasks/0400-0499/0402-DelayedScentTracking3D/task-v1/env-1.0.6/windows/DelayedScentTracking3D-task-v1-env-1.0.6-windows.zip",
-          "size_bytes": 3046281,
-          "sha256": "db615184381f815969a7686b9152bd55e0c93c17cfcc2ce86566d0a08a9442a0",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0400-0499/0402-DelayedScentTracking3D/task-v2/env-1.0.9/windows/DelayedScentTracking3D-task-v2-env-1.0.9-windows.zip",
+          "path": "artifacts/tasks/0400-0499/0402-DelayedScentTracking3D/task-v2/env-1.0.9/windows/DelayedScentTracking3D-task-v2-env-1.0.9-windows.zip",
+          "size_bytes": 3046364,
+          "sha256": "d1b620558672a1b6ab5475d6c49743b87c7dd7de2162780bdfc82122c88cbba1",
           "archive_format": "zip"
         }
       }
@@ -10183,25 +10183,25 @@
     "EchoChamberReconstruction3D": {
       "task_id": 403,
       "task_name": "EchoChamberReconstruction3D",
-      "task_version": "finite-g0-v1",
-      "env_version": "1.0.6",
+      "task_version": "finite-g0-v2",
+      "env_version": "1.0.9",
       "platforms": {
         "linux": {
           "label": "Linux",
           "platform": "linux",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0400-0499/0403-EchoChamberReconstruction3D/task-finite-g0-v1/env-1.0.6/linux/EchoChamberReconstruction3D-task-finite-g0-v1-env-1.0.6-linux.zip",
-          "path": "artifacts/tasks/0400-0499/0403-EchoChamberReconstruction3D/task-finite-g0-v1/env-1.0.6/linux/EchoChamberReconstruction3D-task-finite-g0-v1-env-1.0.6-linux.zip",
-          "size_bytes": 2094739,
-          "sha256": "79eae322f1d50459c6c593bc57ed229deb2b09cc15e9960b88d5db202338dfc1",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0400-0499/0403-EchoChamberReconstruction3D/task-finite-g0-v2/env-1.0.9/linux/EchoChamberReconstruction3D-task-finite-g0-v2-env-1.0.9-linux.zip",
+          "path": "artifacts/tasks/0400-0499/0403-EchoChamberReconstruction3D/task-finite-g0-v2/env-1.0.9/linux/EchoChamberReconstruction3D-task-finite-g0-v2-env-1.0.9-linux.zip",
+          "size_bytes": 2094824,
+          "sha256": "eec143b2e87fc7368b2021a5f368bf51bf775abc64477f0d852878e63ff24080",
           "archive_format": "zip"
         },
         "windows": {
           "label": "Windows",
           "platform": "windows",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0400-0499/0403-EchoChamberReconstruction3D/task-finite-g0-v1/env-1.0.6/windows/EchoChamberReconstruction3D-task-finite-g0-v1-env-1.0.6-windows.zip",
-          "path": "artifacts/tasks/0400-0499/0403-EchoChamberReconstruction3D/task-finite-g0-v1/env-1.0.6/windows/EchoChamberReconstruction3D-task-finite-g0-v1-env-1.0.6-windows.zip",
-          "size_bytes": 1118246,
-          "sha256": "d1ddc44dbf4805750edfa115cf349381fd2e4e8641902041f9a5d3dd16955f9b",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0400-0499/0403-EchoChamberReconstruction3D/task-finite-g0-v2/env-1.0.9/windows/EchoChamberReconstruction3D-task-finite-g0-v2-env-1.0.9-windows.zip",
+          "path": "artifacts/tasks/0400-0499/0403-EchoChamberReconstruction3D/task-finite-g0-v2/env-1.0.9/windows/EchoChamberReconstruction3D-task-finite-g0-v2-env-1.0.9-windows.zip",
+          "size_bytes": 1118331,
+          "sha256": "301eb0f0787e0afba9b922811087d122d16a9499b175d91459a6497447e0ff6a",
           "archive_format": "zip"
         }
       }
@@ -10209,25 +10209,25 @@
     "LocalScanAssembly3D": {
       "task_id": 404,
       "task_name": "LocalScanAssembly3D",
-      "task_version": "g0-v1",
-      "env_version": "1.0.6",
+      "task_version": "g0-v2",
+      "env_version": "1.0.9",
       "platforms": {
         "linux": {
           "label": "Linux",
           "platform": "linux",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0400-0499/0404-LocalScanAssembly3D/task-g0-v1/env-1.0.6/linux/LocalScanAssembly3D-task-g0-v1-env-1.0.6-linux.zip",
-          "path": "artifacts/tasks/0400-0499/0404-LocalScanAssembly3D/task-g0-v1/env-1.0.6/linux/LocalScanAssembly3D-task-g0-v1-env-1.0.6-linux.zip",
-          "size_bytes": 1553992,
-          "sha256": "15f6e2d0573dcf55a7120e48a6f967faa39f578e5b7e2f8f0386b2c024e614ac",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0400-0499/0404-LocalScanAssembly3D/task-g0-v2/env-1.0.9/linux/LocalScanAssembly3D-task-g0-v2-env-1.0.9-linux.zip",
+          "path": "artifacts/tasks/0400-0499/0404-LocalScanAssembly3D/task-g0-v2/env-1.0.9/linux/LocalScanAssembly3D-task-g0-v2-env-1.0.9-linux.zip",
+          "size_bytes": 1554081,
+          "sha256": "bc5f5c452fe5e452fec3e60c4343c8e0d2fbc3fd8234814aaead0213dc8cab08",
           "archive_format": "zip"
         },
         "windows": {
           "label": "Windows",
           "platform": "windows",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0400-0499/0404-LocalScanAssembly3D/task-g0-v1/env-1.0.6/windows/LocalScanAssembly3D-task-g0-v1-env-1.0.6-windows.zip",
-          "path": "artifacts/tasks/0400-0499/0404-LocalScanAssembly3D/task-g0-v1/env-1.0.6/windows/LocalScanAssembly3D-task-g0-v1-env-1.0.6-windows.zip",
-          "size_bytes": 580738,
-          "sha256": "ec66b45ea188323a2dab1cb16cbde1f04c015a03f2d9c43ca6aba9b8ae7b9f03",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0400-0499/0404-LocalScanAssembly3D/task-g0-v2/env-1.0.9/windows/LocalScanAssembly3D-task-g0-v2-env-1.0.9-windows.zip",
+          "path": "artifacts/tasks/0400-0499/0404-LocalScanAssembly3D/task-g0-v2/env-1.0.9/windows/LocalScanAssembly3D-task-g0-v2-env-1.0.9-windows.zip",
+          "size_bytes": 580827,
+          "sha256": "b27634a49688cc0f69261a87cbb950db3356dd193d39a2cd4c5907d2cf57c279",
           "archive_format": "zip"
         }
       }
@@ -11093,25 +11093,25 @@
     "Task438_ContinuousSurfaceUVUnfolding3D": {
       "task_id": 438,
       "task_name": "Task438_ContinuousSurfaceUVUnfolding3D",
-      "task_version": "v1",
-      "env_version": "1.0.6",
+      "task_version": "v3",
+      "env_version": "1.0.9",
       "platforms": {
         "linux": {
           "label": "Linux",
           "platform": "linux",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0400-0499/0438-Task438_ContinuousSurfaceUVUnfolding3D/task-v1/env-1.0.6/linux/Task438_ContinuousSurfaceUVUnfolding3D-task-v1-env-1.0.6-linux.zip",
-          "path": "artifacts/tasks/0400-0499/0438-Task438_ContinuousSurfaceUVUnfolding3D/task-v1/env-1.0.6/linux/Task438_ContinuousSurfaceUVUnfolding3D-task-v1-env-1.0.6-linux.zip",
-          "size_bytes": 932457,
-          "sha256": "ebd4996d44f2c7717d22ff8df351583e904752d9437229f3e7be28096348a676",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0400-0499/0438-Task438_ContinuousSurfaceUVUnfolding3D/task-v3/env-1.0.9/linux/Task438_ContinuousSurfaceUVUnfolding3D-task-v3-env-1.0.9-linux.zip",
+          "path": "artifacts/tasks/0400-0499/0438-Task438_ContinuousSurfaceUVUnfolding3D/task-v3/env-1.0.9/linux/Task438_ContinuousSurfaceUVUnfolding3D-task-v3-env-1.0.9-linux.zip",
+          "size_bytes": 956436,
+          "sha256": "e49c6c513893893f0193c63a1612c9344e613f69e1bdfdcaf45fc07b5f116c1a",
           "archive_format": "zip"
         },
         "windows": {
           "label": "Windows",
           "platform": "windows",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0400-0499/0438-Task438_ContinuousSurfaceUVUnfolding3D/task-v1/env-1.0.6/windows/Task438_ContinuousSurfaceUVUnfolding3D-task-v1-env-1.0.6-windows.zip",
-          "path": "artifacts/tasks/0400-0499/0438-Task438_ContinuousSurfaceUVUnfolding3D/task-v1/env-1.0.6/windows/Task438_ContinuousSurfaceUVUnfolding3D-task-v1-env-1.0.6-windows.zip",
-          "size_bytes": 498727,
-          "sha256": "cfc9fd07e86674a712586ad87a16932a2f72fb8dc4ecaa0a68026a68b3200963",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0400-0499/0438-Task438_ContinuousSurfaceUVUnfolding3D/task-v3/env-1.0.9/windows/Task438_ContinuousSurfaceUVUnfolding3D-task-v3-env-1.0.9-windows.zip",
+          "path": "artifacts/tasks/0400-0499/0438-Task438_ContinuousSurfaceUVUnfolding3D/task-v3/env-1.0.9/windows/Task438_ContinuousSurfaceUVUnfolding3D-task-v3-env-1.0.9-windows.zip",
+          "size_bytes": 499826,
+          "sha256": "2e86b6c157cbeb1f44b5981451578aadb9121a6749975ead968efe74ed7035eb",
           "archive_format": "zip"
         }
       }
@@ -11119,25 +11119,25 @@
     "Task439_MultiscaleVoxelTopologyEdit3D": {
       "task_id": 439,
       "task_name": "Task439_MultiscaleVoxelTopologyEdit3D",
-      "task_version": "v1",
-      "env_version": "1.0.6",
+      "task_version": "v2",
+      "env_version": "1.0.9",
       "platforms": {
         "linux": {
           "label": "Linux",
           "platform": "linux",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0400-0499/0439-Task439_MultiscaleVoxelTopologyEdit3D/task-v1/env-1.0.6/linux/Task439_MultiscaleVoxelTopologyEdit3D-task-v1-env-1.0.6-linux.zip",
-          "path": "artifacts/tasks/0400-0499/0439-Task439_MultiscaleVoxelTopologyEdit3D/task-v1/env-1.0.6/linux/Task439_MultiscaleVoxelTopologyEdit3D-task-v1-env-1.0.6-linux.zip",
-          "size_bytes": 1089535,
-          "sha256": "68318c903d3c8e9db9bc879d7aeaa5618e04cd0983b1c17b16e1ac4b1414d35b",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0400-0499/0439-Task439_MultiscaleVoxelTopologyEdit3D/task-v2/env-1.0.9/linux/Task439_MultiscaleVoxelTopologyEdit3D-task-v2-env-1.0.9-linux.zip",
+          "path": "artifacts/tasks/0400-0499/0439-Task439_MultiscaleVoxelTopologyEdit3D/task-v2/env-1.0.9/linux/Task439_MultiscaleVoxelTopologyEdit3D-task-v2-env-1.0.9-linux.zip",
+          "size_bytes": 1089933,
+          "sha256": "d4b803a51a5b31b2bb37baa1a1bbddb860cff5d53ad406879355565853ffaacd",
           "archive_format": "zip"
         },
         "windows": {
           "label": "Windows",
           "platform": "windows",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0400-0499/0439-Task439_MultiscaleVoxelTopologyEdit3D/task-v1/env-1.0.6/windows/Task439_MultiscaleVoxelTopologyEdit3D-task-v1-env-1.0.6-windows.zip",
-          "path": "artifacts/tasks/0400-0499/0439-Task439_MultiscaleVoxelTopologyEdit3D/task-v1/env-1.0.6/windows/Task439_MultiscaleVoxelTopologyEdit3D-task-v1-env-1.0.6-windows.zip",
-          "size_bytes": 666407,
-          "sha256": "93b5492b52b1fc59a794743759ec186e6f7f403c6202c9b950c7e04544daeb74",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0400-0499/0439-Task439_MultiscaleVoxelTopologyEdit3D/task-v2/env-1.0.9/windows/Task439_MultiscaleVoxelTopologyEdit3D-task-v2-env-1.0.9-windows.zip",
+          "path": "artifacts/tasks/0400-0499/0439-Task439_MultiscaleVoxelTopologyEdit3D/task-v2/env-1.0.9/windows/Task439_MultiscaleVoxelTopologyEdit3D-task-v2-env-1.0.9-windows.zip",
+          "size_bytes": 666805,
+          "sha256": "c7d17ad866ba0de4acefa7906808d750e918da155d7c4c74978ae1f92742065c",
           "archive_format": "zip"
         }
       }
@@ -11145,25 +11145,25 @@
     "Task440_CoupledSpringCapControl3D": {
       "task_id": 440,
       "task_name": "Task440_CoupledSpringCapControl3D",
-      "task_version": "v1",
-      "env_version": "1.0.6",
+      "task_version": "v2",
+      "env_version": "1.0.9",
       "platforms": {
         "linux": {
           "label": "Linux",
           "platform": "linux",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0400-0499/0440-Task440_CoupledSpringCapControl3D/task-v1/env-1.0.6/linux/Task440_CoupledSpringCapControl3D-task-v1-env-1.0.6-linux.zip",
-          "path": "artifacts/tasks/0400-0499/0440-Task440_CoupledSpringCapControl3D/task-v1/env-1.0.6/linux/Task440_CoupledSpringCapControl3D-task-v1-env-1.0.6-linux.zip",
-          "size_bytes": 2132011,
-          "sha256": "54cd5182c70985e70c6b2c1d8518b6564824456b1cfa6f2a7b0b8ada90a8de23",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0400-0499/0440-Task440_CoupledSpringCapControl3D/task-v2/env-1.0.9/linux/Task440_CoupledSpringCapControl3D-task-v2-env-1.0.9-linux.zip",
+          "path": "artifacts/tasks/0400-0499/0440-Task440_CoupledSpringCapControl3D/task-v2/env-1.0.9/linux/Task440_CoupledSpringCapControl3D-task-v2-env-1.0.9-linux.zip",
+          "size_bytes": 2132182,
+          "sha256": "859fc14325dc18a8dc1fa8d13ffee8c2ea1a8b6b1942b06e39546a554e9b9c06",
           "archive_format": "zip"
         },
         "windows": {
           "label": "Windows",
           "platform": "windows",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0400-0499/0440-Task440_CoupledSpringCapControl3D/task-v1/env-1.0.6/windows/Task440_CoupledSpringCapControl3D-task-v1-env-1.0.6-windows.zip",
-          "path": "artifacts/tasks/0400-0499/0440-Task440_CoupledSpringCapControl3D/task-v1/env-1.0.6/windows/Task440_CoupledSpringCapControl3D-task-v1-env-1.0.6-windows.zip",
-          "size_bytes": 1719467,
-          "sha256": "ef7d918051f233c1eed6a5c24a7ca51da608c1e64375dfc56df54579e445dbc9",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0400-0499/0440-Task440_CoupledSpringCapControl3D/task-v2/env-1.0.9/windows/Task440_CoupledSpringCapControl3D-task-v2-env-1.0.9-windows.zip",
+          "path": "artifacts/tasks/0400-0499/0440-Task440_CoupledSpringCapControl3D/task-v2/env-1.0.9/windows/Task440_CoupledSpringCapControl3D-task-v2-env-1.0.9-windows.zip",
+          "size_bytes": 1719638,
+          "sha256": "d0eb9feccc33e1473bf69556be6ab79ffcb3d551c7d283269479d7707f1e19b3",
           "archive_format": "zip"
         }
       }
@@ -11171,25 +11171,25 @@
     "Task441_PartialSphericalRibbonPeeling3D": {
       "task_id": 441,
       "task_name": "Task441_PartialSphericalRibbonPeeling3D",
-      "task_version": "v1",
-      "env_version": "1.0.6",
+      "task_version": "v2",
+      "env_version": "1.0.9",
       "platforms": {
         "linux": {
           "label": "Linux",
           "platform": "linux",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0400-0499/0441-Task441_PartialSphericalRibbonPeeling3D/task-v1/env-1.0.6/linux/Task441_PartialSphericalRibbonPeeling3D-task-v1-env-1.0.6-linux.zip",
-          "path": "artifacts/tasks/0400-0499/0441-Task441_PartialSphericalRibbonPeeling3D/task-v1/env-1.0.6/linux/Task441_PartialSphericalRibbonPeeling3D-task-v1-env-1.0.6-linux.zip",
-          "size_bytes": 2143942,
-          "sha256": "89daa8c19e40c0ee28ecdde8f9759173285e09c928535c99b63603aa6cfa5c8f",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0400-0499/0441-Task441_PartialSphericalRibbonPeeling3D/task-v2/env-1.0.9/linux/Task441_PartialSphericalRibbonPeeling3D-task-v2-env-1.0.9-linux.zip",
+          "path": "artifacts/tasks/0400-0499/0441-Task441_PartialSphericalRibbonPeeling3D/task-v2/env-1.0.9/linux/Task441_PartialSphericalRibbonPeeling3D-task-v2-env-1.0.9-linux.zip",
+          "size_bytes": 2144116,
+          "sha256": "d1e2db3db9e624a24b53f3ad73c1eda68c2bc90c87f885d8b8bc7744605b012c",
           "archive_format": "zip"
         },
         "windows": {
           "label": "Windows",
           "platform": "windows",
-          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/3b5f1a9d4255b21ebbcd2ea7ed49792204151f77/artifacts/tasks/0400-0499/0441-Task441_PartialSphericalRibbonPeeling3D/task-v1/env-1.0.6/windows/Task441_PartialSphericalRibbonPeeling3D-task-v1-env-1.0.6-windows.zip",
-          "path": "artifacts/tasks/0400-0499/0441-Task441_PartialSphericalRibbonPeeling3D/task-v1/env-1.0.6/windows/Task441_PartialSphericalRibbonPeeling3D-task-v1-env-1.0.6-windows.zip",
-          "size_bytes": 1714517,
-          "sha256": "8fa6bab2b935717a45c9e9ad545ac62774cc03a7f54ebb2993a1d510d1313f5e",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/artifacts/tasks/0400-0499/0441-Task441_PartialSphericalRibbonPeeling3D/task-v2/env-1.0.9/windows/Task441_PartialSphericalRibbonPeeling3D-task-v2-env-1.0.9-windows.zip",
+          "path": "artifacts/tasks/0400-0499/0441-Task441_PartialSphericalRibbonPeeling3D/task-v2/env-1.0.9/windows/Task441_PartialSphericalRibbonPeeling3D-task-v2-env-1.0.9-windows.zip",
+          "size_bytes": 1714691,
+          "sha256": "05713d6ecdc95f600d7519f39d9a7759d90d279ba3888d4c242f938dbead8fd3",
           "archive_format": "zip"
         }
       }
