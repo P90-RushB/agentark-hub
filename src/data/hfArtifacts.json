@@ -2,11 +2,11 @@
   "repo_id": "P90-RushB/AgentArk",
   "dataset_url": "https://huggingface.co/datasets/P90-RushB/AgentArk",
   "registry_created_at": "2026-09-19T13:48:12+00:00",
-  "registry_revision": "fc57eb807c1cc2edd01b74955053d22dd14e95f0",
-  "manifest_sha256": "029421052a44f249b0ad59598482ef52fccba1f0f6ae655177ed977a172424e4",
+  "registry_revision": "28a516c751d536eb3da7bc0f3a77a76ae8d3c337",
+  "manifest_sha256": "fa586a3e0e9cd505276381b014f945bae4659a1a1fee88d16b47b726f20ddde9",
   "registry_path": "registry/tasks.jsonl",
-  "registry_url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/fc57eb807c1cc2edd01b74955053d22dd14e95f0/registry/tasks.jsonl",
-  "registry_sha256": "f1f8cae5c17aba4a72a64d117db6197c15f0e667b3df90592a1595b915d090c4",
+  "registry_url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/28a516c751d536eb3da7bc0f3a77a76ae8d3c337/registry/tasks.jsonl",
+  "registry_sha256": "a8e0ab06176089a15b0fcfcb49bdf804a866e6cb2262790a828219f7e400a7e6",
   "current_release": "env-1.0.9",
   "tasks": {
     "MarbleStop": {
@@ -15278,6 +15278,188 @@
           "path": "artifacts/tasks/0600-0699/0630-Task630_FoamBridgeExtraction3D/task-v1/env-1.0.8/windows/Task630_FoamBridgeExtraction3D-task-v1-env-1.0.8-windows.zip",
           "size_bytes": 1156701,
           "sha256": "94579674d8bba9d846b22944a5e5e4eab81e0a310cab53ea3e29a08f44f718cf",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "G003ThreeBallGateJuggle3D": {
+      "task_id": 601,
+      "task_name": "G003ThreeBallGateJuggle3D",
+      "task_version": "v5",
+      "env_version": "1.0.9",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/28a516c751d536eb3da7bc0f3a77a76ae8d3c337/artifacts/tasks/0600-0699/0601-G003ThreeBallGateJuggle3D/task-v5/env-1.0.9/linux/G003ThreeBallGateJuggle3D-task-v5-env-1.0.9-linux.zip",
+          "path": "artifacts/tasks/0600-0699/0601-G003ThreeBallGateJuggle3D/task-v5/env-1.0.9/linux/G003ThreeBallGateJuggle3D-task-v5-env-1.0.9-linux.zip",
+          "size_bytes": 799655,
+          "sha256": "bc210828f9d583192936eb780cbe841ca0eed58f1c4308ff36f3ed4b13b0eda7",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/28a516c751d536eb3da7bc0f3a77a76ae8d3c337/artifacts/tasks/0600-0699/0601-G003ThreeBallGateJuggle3D/task-v5/env-1.0.9/windows/G003ThreeBallGateJuggle3D-task-v5-env-1.0.9-windows.zip",
+          "path": "artifacts/tasks/0600-0699/0601-G003ThreeBallGateJuggle3D/task-v5/env-1.0.9/windows/G003ThreeBallGateJuggle3D-task-v5-env-1.0.9-windows.zip",
+          "size_bytes": 793810,
+          "sha256": "9e60b74f3e3118372c23b1acba6c5a8baf96ac288a735f8023b723cd4e24cff9",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "Task604_G006QuadrotorSlotTraversal3D": {
+      "task_id": 604,
+      "task_name": "Task604_G006QuadrotorSlotTraversal3D",
+      "task_version": "v5",
+      "env_version": "1.0.9",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/28a516c751d536eb3da7bc0f3a77a76ae8d3c337/artifacts/tasks/0600-0699/0604-Task604_G006QuadrotorSlotTraversal3D/task-v5/env-1.0.9/linux/Task604_G006QuadrotorSlotTraversal3D-task-v5-env-1.0.9-linux.zip",
+          "path": "artifacts/tasks/0600-0699/0604-Task604_G006QuadrotorSlotTraversal3D/task-v5/env-1.0.9/linux/Task604_G006QuadrotorSlotTraversal3D-task-v5-env-1.0.9-linux.zip",
+          "size_bytes": 1269847,
+          "sha256": "6a9e59ef167492b0437e8bb0b56e36b582da91eaebe7fe4e820de6aed4f11c44",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/28a516c751d536eb3da7bc0f3a77a76ae8d3c337/artifacts/tasks/0600-0699/0604-Task604_G006QuadrotorSlotTraversal3D/task-v5/env-1.0.9/windows/Task604_G006QuadrotorSlotTraversal3D-task-v5-env-1.0.9-windows.zip",
+          "path": "artifacts/tasks/0600-0699/0604-Task604_G006QuadrotorSlotTraversal3D/task-v5/env-1.0.9/windows/Task604_G006QuadrotorSlotTraversal3D-task-v5-env-1.0.9-windows.zip",
+          "size_bytes": 680130,
+          "sha256": "d42c310d391f7b936891d9177527de2776e0e2b3c3e88ddade67f74a53b4cdfd",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "Task606_G008CountersteerBicycleGate3D": {
+      "task_id": 606,
+      "task_name": "Task606_G008CountersteerBicycleGate3D",
+      "task_version": "v1",
+      "env_version": "1.0.9",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/28a516c751d536eb3da7bc0f3a77a76ae8d3c337/artifacts/tasks/0600-0699/0606-Task606_G008CountersteerBicycleGate3D/task-v1/env-1.0.9/linux/Task606_G008CountersteerBicycleGate3D-task-v1-env-1.0.9-linux.zip",
+          "path": "artifacts/tasks/0600-0699/0606-Task606_G008CountersteerBicycleGate3D/task-v1/env-1.0.9/linux/Task606_G008CountersteerBicycleGate3D-task-v1-env-1.0.9-linux.zip",
+          "size_bytes": 4276057,
+          "sha256": "2516df0aa9f12512b87babbb34e13cb76bf072438c610ca3ff961bf662e31bd8",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/28a516c751d536eb3da7bc0f3a77a76ae8d3c337/artifacts/tasks/0600-0699/0606-Task606_G008CountersteerBicycleGate3D/task-v1/env-1.0.9/windows/Task606_G008CountersteerBicycleGate3D-task-v1-env-1.0.9-windows.zip",
+          "path": "artifacts/tasks/0600-0699/0606-Task606_G008CountersteerBicycleGate3D/task-v1/env-1.0.9/windows/Task606_G008CountersteerBicycleGate3D-task-v1-env-1.0.9-windows.zip",
+          "size_bytes": 3859030,
+          "sha256": "32b83c8cb851377ff3d969a410dbfa2f974673c457bd5727af3b3e60b5f672b8",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "Task608_G010SingleBallDispenser3D": {
+      "task_id": 608,
+      "task_name": "Task608_G010SingleBallDispenser3D",
+      "task_version": "v4",
+      "env_version": "1.0.9",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/28a516c751d536eb3da7bc0f3a77a76ae8d3c337/artifacts/tasks/0600-0699/0608-Task608_G010SingleBallDispenser3D/task-v4/env-1.0.9/linux/Task608_G010SingleBallDispenser3D-task-v4-env-1.0.9-linux.zip",
+          "path": "artifacts/tasks/0600-0699/0608-Task608_G010SingleBallDispenser3D/task-v4/env-1.0.9/linux/Task608_G010SingleBallDispenser3D-task-v4-env-1.0.9-linux.zip",
+          "size_bytes": 2005628,
+          "sha256": "b092db7aba0d5c29aad8245cb6c4379326cc81b69900b9eecdd4f719859fbb66",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/28a516c751d536eb3da7bc0f3a77a76ae8d3c337/artifacts/tasks/0600-0699/0608-Task608_G010SingleBallDispenser3D/task-v4/env-1.0.9/windows/Task608_G010SingleBallDispenser3D-task-v4-env-1.0.9-windows.zip",
+          "path": "artifacts/tasks/0600-0699/0608-Task608_G010SingleBallDispenser3D/task-v4/env-1.0.9/windows/Task608_G010SingleBallDispenser3D-task-v4-env-1.0.9-windows.zip",
+          "size_bytes": 1577182,
+          "sha256": "9ec2608ec2248bf4679bbf05cef0dbd0e9458a4e04e01ab0dd9cc5f38670112d",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "Task609_G011SlopedDoubleTrailerParking3D": {
+      "task_id": 609,
+      "task_name": "Task609_G011SlopedDoubleTrailerParking3D",
+      "task_version": "v2",
+      "env_version": "1.0.9",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/28a516c751d536eb3da7bc0f3a77a76ae8d3c337/artifacts/tasks/0600-0699/0609-Task609_G011SlopedDoubleTrailerParking3D/task-v2/env-1.0.9/linux/Task609_G011SlopedDoubleTrailerParking3D-task-v2-env-1.0.9-linux.zip",
+          "path": "artifacts/tasks/0600-0699/0609-Task609_G011SlopedDoubleTrailerParking3D/task-v2/env-1.0.9/linux/Task609_G011SlopedDoubleTrailerParking3D-task-v2-env-1.0.9-linux.zip",
+          "size_bytes": 2648939,
+          "sha256": "568e18681b91b7b41619b91e7ab8035caa4a1a0a17f2d49a5edd826a64685b89",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/28a516c751d536eb3da7bc0f3a77a76ae8d3c337/artifacts/tasks/0600-0699/0609-Task609_G011SlopedDoubleTrailerParking3D/task-v2/env-1.0.9/windows/Task609_G011SlopedDoubleTrailerParking3D-task-v2-env-1.0.9-windows.zip",
+          "path": "artifacts/tasks/0600-0699/0609-Task609_G011SlopedDoubleTrailerParking3D/task-v2/env-1.0.9/windows/Task609_G011SlopedDoubleTrailerParking3D-task-v2-env-1.0.9-windows.zip",
+          "size_bytes": 1429977,
+          "sha256": "8c193a79e835ce48eae9c13df0f07b3e4d4ab808b7f2f6d8fd6841f1722f62b3",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "Task611_G013MagneticCapsuleSlitSteering3D": {
+      "task_id": 611,
+      "task_name": "Task611_G013MagneticCapsuleSlitSteering3D",
+      "task_version": "v1",
+      "env_version": "1.0.9",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/28a516c751d536eb3da7bc0f3a77a76ae8d3c337/artifacts/tasks/0600-0699/0611-Task611_G013MagneticCapsuleSlitSteering3D/task-v1/env-1.0.9/linux/Task611_G013MagneticCapsuleSlitSteering3D-task-v1-env-1.0.9-linux.zip",
+          "path": "artifacts/tasks/0600-0699/0611-Task611_G013MagneticCapsuleSlitSteering3D/task-v1/env-1.0.9/linux/Task611_G013MagneticCapsuleSlitSteering3D-task-v1-env-1.0.9-linux.zip",
+          "size_bytes": 895843,
+          "sha256": "6235a7f4baa8d757f81b89d1d4585d65c905002343458c53a2efaea3cfa33ba3",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/28a516c751d536eb3da7bc0f3a77a76ae8d3c337/artifacts/tasks/0600-0699/0611-Task611_G013MagneticCapsuleSlitSteering3D/task-v1/env-1.0.9/windows/Task611_G013MagneticCapsuleSlitSteering3D-task-v1-env-1.0.9-windows.zip",
+          "path": "artifacts/tasks/0600-0699/0611-Task611_G013MagneticCapsuleSlitSteering3D/task-v1/env-1.0.9/windows/Task611_G013MagneticCapsuleSlitSteering3D-task-v1-env-1.0.9-windows.zip",
+          "size_bytes": 460443,
+          "sha256": "34170cc7f0cf9e1b606ee4c868425b362113957fef6cdf8262c0df908057345e",
+          "archive_format": "zip"
+        }
+      }
+    },
+    "Task612_G014OccludedLightCurtainHandoff3D": {
+      "task_id": 612,
+      "task_name": "Task612_G014OccludedLightCurtainHandoff3D",
+      "task_version": "v9",
+      "env_version": "1.0.9",
+      "platforms": {
+        "linux": {
+          "label": "Linux",
+          "platform": "linux",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/28a516c751d536eb3da7bc0f3a77a76ae8d3c337/artifacts/tasks/0600-0699/0612-Task612_G014OccludedLightCurtainHandoff3D/task-v9/env-1.0.9/linux/Task612_G014OccludedLightCurtainHandoff3D-task-v9-env-1.0.9-linux.zip",
+          "path": "artifacts/tasks/0600-0699/0612-Task612_G014OccludedLightCurtainHandoff3D/task-v9/env-1.0.9/linux/Task612_G014OccludedLightCurtainHandoff3D-task-v9-env-1.0.9-linux.zip",
+          "size_bytes": 1051374,
+          "sha256": "78535e7df9556d669d4b652688ba294149ba84baf3c0c50feefa77e413af816f",
+          "archive_format": "zip"
+        },
+        "windows": {
+          "label": "Windows",
+          "platform": "windows",
+          "url": "https://huggingface.co/datasets/P90-RushB/AgentArk/resolve/28a516c751d536eb3da7bc0f3a77a76ae8d3c337/artifacts/tasks/0600-0699/0612-Task612_G014OccludedLightCurtainHandoff3D/task-v9/env-1.0.9/windows/Task612_G014OccludedLightCurtainHandoff3D-task-v9-env-1.0.9-windows.zip",
+          "path": "artifacts/tasks/0600-0699/0612-Task612_G014OccludedLightCurtainHandoff3D/task-v9/env-1.0.9/windows/Task612_G014OccludedLightCurtainHandoff3D-task-v9-env-1.0.9-windows.zip",
+          "size_bytes": 631849,
+          "sha256": "42424fdf7c3d6e0303b3c4b7a015be4b42a7483a46596020011da92a02ad4bdc",
           "archive_format": "zip"
         }
       }
